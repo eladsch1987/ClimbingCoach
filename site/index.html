@@ -88,6 +88,7 @@ select { flex: 1 1 100%; min-width: 0; }
 .vid { color: var(--work); font-weight: 600; text-decoration: none; font-size: 0.92rem; }
 .next { color: var(--muted); font-size: 0.88rem; }
 .vidrow { display: flex; gap: 16px; justify-content: center; align-items: center; flex-wrap: wrap; }
+.swapsel { appearance: none; -webkit-appearance: none; width: auto; max-width: 100%; text-align: center; }
 .cuebtn { font: 600 0.92rem var(--font-body); color: var(--work); background: var(--work-soft); border: none; border-radius: 999px; padding: 6px 12px; cursor: pointer; }
 
 .primary {
@@ -146,7 +147,7 @@ ol.list li.cur button { color: var(--work); font-weight: 700; }
     <div class="pic" id="pic"></div>
     <div class="dots" id="dots"></div>
     <p class="cue" id="cue"></p>
-    <div class="vidrow"><button class="cuebtn" id="cue-btn" type="button">🔊 Hear how</button><a class="vid" id="vid" href="#" target="_blank" rel="noopener">▶ Video (YouTube)</a></div>
+    <div class="vidrow"><button class="cuebtn" id="cue-btn" type="button">🔊 Hear how</button><a class="vid" id="vid" href="#" target="_blank" rel="noopener">▶ Video (YouTube)</a><select class="cuebtn swapsel" id="swap" aria-label="Swap exercise"></select></div>
   </section>
 
   <button class="primary" id="primary" type="button">Start</button>
@@ -191,8 +192,13 @@ const EX = {
   glides:   { name: "Tendon glides", vid: "_7Uikppmd_o", cue: "Straight → hook fist → full fist → tabletop → flat fist. Slow, 2 s each." },
   abra:     { name: "Abrahangs (20 mm)", vid: "VOI2Xcbe45I", cue: "Feet stay on the floor. Pull gently: effort 2–4 out of 10." },
   pulltest: { name: "Max pull-up test", vid: "rmdn5X_KLkY", cue: "One all-out set. Dead hang start, chin over bar, full lockout. Only clean reps count." },
-  pikeel:   { name: "Pike push-ups, feet up (handles)", like: "pike", vid: "5IcgscNCId8", cue: "Replaces the DB press. Feet on a bench, hips high over your hands, handles under the shoulders. Head down toward the gap between your hands. Too hard: feet on the floor." },
-  bulg:     { name: "Bulgarian split squats", like: "split", vid: "oGTVhFgRnes", cue: "Back foot on a bench, front foot a big step forward. 3 s down, back knee toward the floor. Left leg, then right = 1 set." },
+  pikeel:   { name: "Pike push-ups, feet up (handles)", like: "pike", sameVoice: true, vid: "5IcgscNCId8", cue: "Replaces the DB press. Feet on a bench, hips high over your hands, handles under the shoulders. Head down toward the gap between your hands. Too hard: feet on the floor." },
+  bulg:     { name: "Bulgarian split squats", like: "split", sameVoice: true, vid: "oGTVhFgRnes", cue: "Back foot on a bench, front foot a big step forward. 3 s down, back knee toward the floor. Left leg, then right = 1 set." },
+  dbrow:    { name: "One-arm dumbbell row (8 kg)", vid: "S_kOe9mOLlg", cue: "Knee and hand on a chair, back flat. Palm facing in, no twisting. Pull the elbow back toward your hip, squeeze the shoulder blade, 3 s down. Left, then right = 1 set." },
+  tablerow: { name: "Table rows (inverted row)", like: "ringrow", vid: "6NTruShwwKk", cue: "Only a sturdy table that can't tip. Lie under it, hold the edge shoulder-width, body straight. Pull your chest to the table, 3 s down. Bend the knees to make it easier." },
+  lyingleg: { name: "Lying leg raises", vid: "sY2ZgV2Sj_s", cue: "No grip needed. Lower back pressed into the floor. Lift the legs to vertical, lower slowly and stop before the back arches. Bend the knees to make it easier." },
+  jacks:    { name: "Jumping jacks", vid: "", cue: "Indoor jump-rope swap. Light and quick on the balls of your feet." },
+  revfly:   { name: "Bent-over reverse fly (light)", vid: "xXIMFBUid3c", cue: "Light dumbbells (1.25–2.5 kg), palms facing in. Hinge until the chest is near parallel, back flat. Raise the arms out to the sides, squeeze the shoulder blades, slow down." },
   easyclimb:{ name: "Easy problems", vid: "", cue: "8–12 problems from V0 up to V3. Silent feet. Then start your session." },
 };
 
@@ -419,6 +425,33 @@ const TRIM_STEPS = [
   it => { if (ACC.has(it.ex)) it.drop = true; },
   it => { if (it.type === "circuit" && it.parts.length > 3) it.parts = it.parts.slice(0, 3); if (it.sets > 1 && !ACC.has(it.ex)) it.sets -= 1; },
 ];
+// ---- Exercise swaps: same muscles, different equipment. Chosen in the timer, kept for today only. ----
+const SWAP_GROUPS = [["ringrow", "dbrow", "tablerow"], ["ringpush", "pushup"], ["pike", "pikeel", "ohp"], ["split", "bulg"], ["knees", "lyingleg"], ["rope", "jacks"], ["facepull", "revfly"]];
+const SWAP_DOSE = {
+  ringrow: { target: "10", unit: "reps, 3 s down" }, dbrow: { target: "12–15", unit: "reps each arm, 3 s down" }, tablerow: { target: "8–10", unit: "reps, 3 s down" },
+  ringpush: { target: "8–12", unit: "reps" }, pushup: { target: "12–15", unit: "reps on handles, 3 s down" },
+  pike: { target: "6–10", unit: "reps, on handles" }, pikeel: { target: "5–8", unit: "reps, slow" }, ohp: { target: "10–12", unit: "reps each arm" },
+  split: { target: "10", unit: "reps each leg" }, bulg: { target: "8–10", unit: "reps each leg" },
+  knees: { target: "8", unit: "reps" }, lyingleg: { target: "10–12", unit: "reps, slow" },
+  facepull: { target: "12–15", unit: "reps, slow" }, revfly: { target: "12–15", unit: "reps, light, slow" },
+};
+const swapGroup = k => SWAP_GROUPS.find(g => g.includes(k));
+let swaps = {};
+const today = () => new Date().toISOString().slice(0, 10);
+function loadSwaps(id) {
+  try { const v = JSON.parse(load("timer-swap-" + id) || "null"); swaps = v && v.day === today() ? v.map : {}; } catch (e) { swaps = {}; }
+}
+function saveSwaps(id) { store("timer-swap-" + id, JSON.stringify({ day: today(), map: swaps })); }
+function swappedItems(items) {
+  return items.map(it => {
+    const to = swaps[it.ex];
+    if (!to || to === it.ex || !EX[to]) return it;
+    const out = { ...it, ex: to, orig: it.ex };
+    if (it.type === "reps" && SWAP_DOSE[to]) Object.assign(out, SWAP_DOSE[to]);
+    return out;
+  });
+}
+const swappedBase = () => ({ ...baseSession, items: swappedItems(baseSession.items) });
 function fitSession(base, mins) {
   let items = JSON.parse(JSON.stringify(base.items));
   if (!mins) return items;
@@ -439,7 +472,7 @@ const els = {
   session: $("session"), sound: $("sound"), reset: $("reset"), progress: $("progress"), elapsed: $("elapsed"),
   stage: $("stage"), phaseLabel: $("phaseLabel"), exName: $("exName"), setLabel: $("setLabel"), big: $("big"),
   bar: $("bar"), pic: $("pic"), barFill: $("barFill"), dots: $("dots"), cue: $("cue"), vid: $("vid"),
-  dur: $("dur"), primary: $("primary"), back: $("back"), plus: $("plus"), skip: $("skip"), next: $("next"), list: $("list"),
+  dur: $("dur"), swap: $("swap"), primary: $("primary"), back: $("back"), plus: $("plus"), skip: $("skip"), next: $("next"), list: $("list"),
 };
 
 let session, phases, idx = 0, running = false, remaining = 0, endAt = 0, lastWhole = 0, finished = false;
@@ -512,10 +545,10 @@ function sessionOptions() {
   els.session.innerHTML = SESSIONS.map(s => `<option value="${s.id}">${baseName(s)} · ~${estMin(s.items)} min</option>`).join("");
 }
 function durOptions() {
-  const full = estMin(baseSession.items);
+  const sb = swappedBase(), full = estMin(sb.items);
   const opts = [`<option value="0">Time: full · ~${full} min</option>`];
   [60, 50, 45, 40, 35, 30, 25, 20, 15].filter(m => m < full - 2).forEach(m => {
-    const got = estMin(fitSession(baseSession, m));
+    const got = estMin(fitSession(sb, m));
     if (got <= m + 3) opts.push(`<option value="${m}">Time: ${m} min${got < m - 2 ? ` (~${got})` : ""}</option>`);
   });
   els.dur.innerHTML = opts.join("");
@@ -525,7 +558,7 @@ function durOptions() {
 }
 function applyFit(keepPlace) {
   const oldItems = session && session.id === baseSession.id ? session.items : null, old = phases && phases[idx], oldPhases = phases, oldIdx = idx;
-  session = { ...baseSession, items: fitSession(baseSession, fitMins) };
+  session = { ...baseSession, items: fitSession(swappedBase(), fitMins) };
   phases = build(session);
   durOptions(); renderList();
   if (!keepPlace || !oldItems || !old) { startedAt = null; finished = false; enter(0, false); return; }
@@ -534,7 +567,7 @@ function applyFit(keepPlace) {
   if (old.kind === "rest" && old.transition) { oi = old.ei + 1; set = 1; }
   else if (old.kind === "rest") { const prev = oldPhases.slice(0, oldIdx).reverse().find(p => p.kind === "work"); set = prev ? prev.set + 1 : 1; }
   for (; oi < oldItems.length; oi++, set = 1) {
-    const ni = session.items.findIndex(it => it.ex === oldItems[oi].ex);
+    const ni = session.items.findIndex(it => (it.orig || it.ex) === (oldItems[oi].orig || oldItems[oi].ex));
     if (ni < 0) continue;
     let pi = phases.findIndex(p => p.ei === ni && p.kind === "work" && p.set >= Math.min(set, session.items[ni].sets || set));
     if (pi < 0) pi = phases.findIndex(p => p.ei === ni && p.kind === "work");
@@ -545,6 +578,7 @@ function applyFit(keepPlace) {
 function setSession(id) {
   baseSession = SESSIONS.find(s => s.id === id) || SESSIONS[0];
   fitMins = Number(load("timer-dur-" + baseSession.id)) || 0;
+  loadSwaps(baseSession.id);
   els.session.value = baseSession.id;
   store("timer-session", baseSession.id);
   session = null; phases = null;
@@ -572,7 +606,7 @@ function cueKey(i) {
   const q = phases[i]; if (!q) return null;
   const it = session.items[q.ei];
   if (it.type === "circuit") { const part = it.parts[q.set - 1]; return part && part.pic ? "hip_" + part.pic.replace("R", "") : "hips"; }
-  return LIKE(it.ex);
+  return CUE_PARTS[it.ex] ? it.ex : EX[it.ex] && EX[it.ex].sameVoice ? LIKE(it.ex) : null;
 }
 function setCueBtn() { const b = document.getElementById("cue-btn"); if (b) b.textContent = cuePlaying ? "■ Stop voice" : "🔊 Hear how"; }
 cueAudio.addEventListener("ended", () => {
@@ -693,6 +727,8 @@ function render() {
   if (part && part.pic) els.cue.textContent = HIP_CUES[part.pic.replace("R", "")];
   els.vid.hidden = !ex.vid;
   if (ex.vid) els.vid.href = V(ex.vid);
+  renderSwap(ppItem || item);
+  document.getElementById("cue-btn").hidden = !cueKey(isRest ? idx + 1 : idx);
 
   // primary button
   els.primary.className = `primary ${isRest ? "rest" : ""}`;
@@ -716,12 +752,23 @@ function render() {
   markList(p.ei);
 }
 
+function renderSwap(it) {
+  const sel = els.swap, orig = it ? it.orig || it.ex : null, g = it && it.type !== "circuit" ? swapGroup(orig) : null;
+  const used = new Set(session.items.map(x => x.ex));
+  const alts = g ? g.filter(k => k !== it.ex && (k === orig || !used.has(k))) : [];
+  sel.hidden = !alts.length;
+  const key = (it ? it.ex : "") + "|" + alts.join(",");
+  if (sel.dataset.k === key) return;
+  sel.dataset.k = key; sel.dataset.orig = orig || "";
+  sel.innerHTML = `<option value="">⇄ Swap exercise</option>` + alts.map(k => `<option value="${k}">${k === orig ? "↺ Back to " : ""}${EX[k].name}</option>`).join("");
+  sel.value = "";
+}
 function renderList() {
   els.list.innerHTML = session.items.map((it, i) => {
     const ex = EX[it.ex];
     const what = it.type === "reps" ? `${it.sets} × ${it.target}` : it.type === "hold" ? `${it.sets} × ${it.secs} s${it.sides ? " each side" : ""}` :
       it.type === "interval" ? `${it.rounds} × ${it.on}/${it.off} s` : `${it.parts.length} positions`;
-    return `<li data-i="${i}"><button type="button" data-i="${i}"><span>${i + 1}. ${ex.name}</span><span>${what}</span></button></li>`;
+    return `<li data-i="${i}"><button type="button" data-i="${i}"><span>${i + 1}. ${ex.name}${it.orig ? " ⇄" : ""}</span><span>${what}</span></button></li>`;
   }).join("");
 }
 function markList(cur) {
@@ -763,6 +810,12 @@ els.list.addEventListener("click", ev => {
   els.listWrap?.removeAttribute("open");
 });
 els.session.addEventListener("change", () => setSession(els.session.value));
+els.swap.addEventListener("change", () => {
+  const v = els.swap.value, o = els.swap.dataset.orig; if (!v || !o) return;
+  if (v === o) delete swaps[o]; else swaps[o] = v;
+  saveSwaps(baseSession.id); els.swap.dataset.k = ""; stopCue();
+  applyFit(true);
+});
 els.dur.addEventListener("change", () => { fitMins = Number(els.dur.value) || 0; store("timer-dur-" + baseSession.id, String(fitMins)); applyFit(true); });
 els.reset.addEventListener("click", () => setSession(session.id));
 document.getElementById("cue-btn").addEventListener("click", () => { if (cuePlaying) { stopCue(); return; } if (finished) return; const q = phases[idx]; playCue(q.kind === "rest" ? cueKey(idx + 1) : cueKey(idx), true); });
