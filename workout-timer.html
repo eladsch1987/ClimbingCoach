@@ -183,7 +183,7 @@ const EX = {
   dbrow:    { name: "One-arm dumbbell row (8 kg)", vid: "S_kOe9mOLlg", cue: "Knee and hand on a chair, back flat. Palm facing in, no twisting. Pull the elbow back toward your hip, squeeze the shoulder blade, 3 s down. Left, then right = 1 set." },
   tablerow: { name: "Table rows (inverted row)", like: "ringrow", vid: "6NTruShwwKk", cue: "Only a sturdy table that can't tip. Lie under it, hold the edge shoulder-width, body straight. Pull your chest to the table, 3 s down. Bend the knees to make it easier." },
   lyingleg: { name: "Lying leg raises", vid: "sY2ZgV2Sj_s", cue: "No grip needed. Lower back pressed into the floor. Lift the legs to vertical, lower slowly and stop before the back arches. Bend the knees to make it easier." },
-  jacks:    { name: "Jumping jacks", vid: "", cue: "Indoor jump-rope swap. Light and quick on the balls of your feet." },
+  jacks:    { name: "Jumping jacks", vid: "Nm3cNG94bEs", cue: "Indoor jump-rope swap. Light and quick on the balls of your feet." },
   revfly:   { name: "Bent-over reverse fly (light)", vid: "xXIMFBUid3c", cue: "Light dumbbells (1.25–2.5 kg), palms facing in. Hinge until the chest is near parallel, back flat. Raise the arms out to the sides, squeeze the shoulder blades, slow down." },
   easyclimb:{ name: "Easy problems", vid: "", cue: "8–12 problems from V0 up to V3. Silent feet. Then start your session." },
 };
@@ -234,7 +234,7 @@ function gripSVG(kind) {
 }
 const GRIP_OF = { "Half crimp": "half", "Open hand": "open", "3-finger drag": "drag" };
 
-const ANIM = new Set(["facepull","frog","ninety","couch","couchR","squat","pancake","rope","scap","pullup","ringrow","tuck","dips","hollow","extrot","pushup","ringpush","pike","ohp","split","sideplank","ytw","scappush","lockoff","knees","pikeel","bulg"]);
+const ANIM = new Set(["facepull","frog","ninety","couch","couchR","squat","pancake","rope","scap","pullup","ringrow","tuck","dips","hollow","extrot","pushup","ringpush","pike","ohp","split","sideplank","ytw","scappush","lockoff","knees","pikeel","bulg","dbrow","tablerow","lyingleg","jacks","revfly"]);
 const LIKE = k => (EX[k] && EX[k].like) || k; // exercise variants reuse the base exercise's picture and voice cue
 function animImg(k) { return `<img src="anim/${k}.webp" alt="" class="anim">`; }
 function picHTML(k) { return ANIM.has(k) ? animImg(k) : PHOTOS[k] ? PHOTOS[k].map(src => `<img src="${src}" alt="" loading="lazy">`).join("") : PICS[k]; }

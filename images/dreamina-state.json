@@ -1178,5 +1178,201 @@
   "submitId": "8dd04bb7-e984-4b37-b5f6-074772748c9b",
   "resourceId": "5f63910a-790b-4625-94da-491e23117008",
   "state": "succeeded"
+ },
+ "dbrow_A": {
+  "nodeId": "node_c6ne5a8j2q",
+  "prompt": "Instructional illustration for a training app. Image 1 {{node:node_d40yr96vwn}}: use only for the man, his grey t-shirt and dark shorts, the grey exercise mat, the plain off-white home background and the flat vector style. Image 2 {{res:ec99ee6e-acce-4de6-a581-497d4c99d9a2}}: use only for the body position and camera angle. Do not copy its gym, room, person, logo or text. Pure side view, he faces RIGHT. Start of a one-arm dumbbell row: his left knee and left hand rest on the seat of a plain wooden chair, back flat and parallel to the floor, right foot on the floor beside the chair. His right arm hangs STRAIGHT DOWN below the shoulder holding one dumbbell with the palm facing his body (neutral grip). Head in line with the back. Full body and the whole chair visible. No text.",
+  "submitId": "8c10e148-6b32-47f1-8b04-8f46023c5a0b",
+  "resourceId": "05a07650-6be4-4aa8-bb92-bcc14c439f19",
+  "state": "succeeded"
+ },
+ "tablerow_A": {
+  "nodeId": "node_kzn5sd2fzp",
+  "prompt": "Instructional illustration for a training app. Image 1 {{node:node_d40yr96vwn}}: use only for the man, his grey t-shirt and dark shorts, the grey exercise mat, the plain off-white home background and the flat vector style. Image 2 {{res:9cd40bd8-2674-44df-89d7-7dc4be7dd923}}: use only for the body position and camera angle. Do not copy its gym, room, person, logo or text. Pure side view, he faces UP, head on the LEFT. Bottom of an inverted row under a sturdy wooden dining table: he lies under the table, hands gripping the edge of the tabletop shoulder-width apart, arms fully straight, body one straight line from shoulders to heels, heels on the floor, back and hips just above the floor. Full body and the whole table visible. No text.",
+  "submitId": "aa89e2e3-b763-48a8-a06b-4821573de912",
+  "resourceId": "7840529d-2138-4c6b-9e03-766423740cf1",
+  "state": "succeeded"
+ },
+ "lyingleg_A": {
+  "nodeId": "node_ymdrqfgw28",
+  "prompt": "Instructional illustration for a training app. Image 1 {{node:node_d40yr96vwn}}: use only for the man, his grey t-shirt and dark shorts, the grey exercise mat, the plain off-white home background and the flat vector style. Image 2 {{res:f2ba6e9d-ab34-454d-a14f-c7085e2ad956}}: use only for the body position and camera angle. Do not copy its gym, room, person, logo or text. Pure side view, head on the LEFT. Start of a lying leg raise: he lies on his back on the mat, legs straight and together just above the mat, arms by his sides with palms down, lower back pressed into the mat, head down. Barefoot. Full body visible. No text.",
+  "submitId": "37baf0dc-ed3d-4d49-be4e-e6277fe42345",
+  "resourceId": "d348b8b8-22b6-4a27-b152-32f0377550c9",
+  "state": "succeeded"
+ },
+ "revfly_A": {
+  "nodeId": "node_t67ytwwh3a",
+  "prompt": "Instructional illustration for a training app. Image 1 {{node:node_d40yr96vwn}}: use only for the man, his grey t-shirt and dark shorts, the grey exercise mat, the plain off-white home background and the flat vector style. Image 2 {{res:c255953f-7d77-4f9c-bea6-650a2b47fbbc}}: use only for the body position and camera angle. Do not copy its gym, room, person, logo or text. Pure side view, he faces RIGHT. Start of a bent-over reverse fly: he stands with knees slightly bent, hips pushed back, back flat with the chest nearly parallel to the floor. Both arms hang straight down under the shoulders holding small light dumbbells, palms facing each other, elbows slightly bent. Head in line with the back. Barefoot on the mat. Full body visible. No text.",
+  "submitId": "13f790ae-a93a-4343-bc71-6a5798e0e19c",
+  "resourceId": "c0e721f1-0be7-4471-b965-fecdfea7a309",
+  "state": "succeeded"
+ },
+ "jacks_A": {
+  "nodeId": "node_50vgtzgd7c",
+  "prompt": "Instructional illustration for a training app. Image 1 {{node:node_d40yr96vwn}}: use only for the man, his grey t-shirt and dark shorts, the grey exercise mat, the plain off-white home background and the flat vector style. Image 2 {{res:7546368e-c2a3-4321-b035-5a8c1c7d9f6c}}: use only for the body position and camera angle. Do not copy its gym, room, person, logo or text. Front view, he faces the viewer. Jumping jack, OPEN position: feet wide apart, wider than shoulders, landing on the balls of the feet with knees soft; both arms straight up overhead in a wide V, hands above the head. Barefoot on the mat. Full body visible. No text.",
+  "submitId": "d70c7c78-5ba0-4442-8a1f-32730975fec5",
+  "resourceId": "699f2310-bd00-40ec-bff5-3719581ea417",
+  "state": "succeeded"
+ },
+ "dbrow_B": {
+  "nodeId": "node_5vzsw5p28w",
+  "prompt": "Instructional illustration for a training app. Image 1 {{node:node_d40yr96vwn}}: use only for the man, his grey t-shirt and dark shorts, the grey exercise mat, the plain off-white home background and the flat vector style. Image 2 {{res:ec99ee6e-acce-4de6-a581-497d4c99d9a2}}: use only for the body position and camera angle. Do not copy its gym, room, person, logo or text. Pure side view, he faces RIGHT. Start of a one-arm dumbbell row: his left knee and left hand rest on the seat of a plain wooden chair, back flat and parallel to the floor, right foot on the floor beside the chair. His right arm hangs STRAIGHT DOWN below the shoulder holding one dumbbell with the palm facing his body (neutral grip). Head in line with the back. Full body and the whole chair visible. No text.",
+  "submitId": "87d31ca2-0a54-4b39-909e-c4c077149fbc",
+  "resourceId": "41a96ba7-2efb-43f9-a545-47c8faecf296",
+  "state": "succeeded"
+ },
+ "tablerow_B": {
+  "nodeId": "node_mqt3kmwpr6",
+  "prompt": "Instructional illustration for a training app. Image 1 {{node:node_d40yr96vwn}}: use only for the man, his grey t-shirt and dark shorts, the grey exercise mat, the plain off-white home background and the flat vector style. Image 2 {{res:9cd40bd8-2674-44df-89d7-7dc4be7dd923}}: use only for the body position and camera angle. Do not copy its gym, room, person, logo or text. Pure side view, he faces UP, head on the LEFT. Bottom of an inverted row under a sturdy wooden dining table: he lies under the table, hands gripping the edge of the tabletop shoulder-width apart, arms fully straight, body one straight line from shoulders to heels, heels on the floor, back and hips just above the floor. Full body and the whole table visible. No text.",
+  "submitId": "61228b9e-d134-4a53-a993-2b3749d8e303",
+  "resourceId": "3d9af895-7cae-4cc1-9bfd-99d266f05695",
+  "state": "succeeded"
+ },
+ "lyingleg_B": {
+  "nodeId": "node_e065xkmbe5",
+  "prompt": "Instructional illustration for a training app. Image 1 {{node:node_d40yr96vwn}}: use only for the man, his grey t-shirt and dark shorts, the grey exercise mat, the plain off-white home background and the flat vector style. Image 2 {{res:f2ba6e9d-ab34-454d-a14f-c7085e2ad956}}: use only for the body position and camera angle. Do not copy its gym, room, person, logo or text. Pure side view, head on the LEFT. Start of a lying leg raise: he lies on his back on the mat, legs straight and together just above the mat, arms by his sides with palms down, lower back pressed into the mat, head down. Barefoot. Full body visible. No text.",
+  "submitId": "f2e1416e-544e-4189-a24e-b87b87271899",
+  "resourceId": "944e8e23-667b-4792-8989-875219525ea6",
+  "state": "succeeded"
+ },
+ "revfly_B": {
+  "nodeId": "node_n13t7b7eyn",
+  "prompt": "Instructional illustration for a training app. Image 1 {{node:node_d40yr96vwn}}: use only for the man, his grey t-shirt and dark shorts, the grey exercise mat, the plain off-white home background and the flat vector style. Image 2 {{res:c255953f-7d77-4f9c-bea6-650a2b47fbbc}}: use only for the body position and camera angle. Do not copy its gym, room, person, logo or text. Pure side view, he faces RIGHT. Start of a bent-over reverse fly: he stands with knees slightly bent, hips pushed back, back flat with the chest nearly parallel to the floor. Both arms hang straight down under the shoulders holding small light dumbbells, palms facing each other, elbows slightly bent. Head in line with the back. Barefoot on the mat. Full body visible. No text.",
+  "submitId": "22692809-dedd-427a-a7f2-513c1b42ecfe",
+  "resourceId": "06524ce2-1c48-41ed-843e-ad636357a40a",
+  "state": "succeeded"
+ },
+ "jacks_B": {
+  "nodeId": "node_bvaxfy2wsz",
+  "prompt": "Instructional illustration for a training app. Image 1 {{node:node_d40yr96vwn}}: use only for the man, his grey t-shirt and dark shorts, the grey exercise mat, the plain off-white home background and the flat vector style. Image 2 {{res:7546368e-c2a3-4321-b035-5a8c1c7d9f6c}}: use only for the body position and camera angle. Do not copy its gym, room, person, logo or text. Front view, he faces the viewer. Jumping jack, OPEN position: feet wide apart, wider than shoulders, landing on the balls of the feet with knees soft; both arms straight up overhead in a wide V, hands above the head. Barefoot on the mat. Full body visible. No text.",
+  "submitId": "8a7ce17f-75db-4d26-989c-d16f7c1846d2",
+  "resourceId": "f9a51ead-a2c4-43a8-941f-f37b1637467e",
+  "state": "succeeded"
+ },
+ "tablerowT_A": {
+  "nodeId": "node_bzxn2p6f1g",
+  "prompt": "Edit {{node:node_kzn5sd2fzp}}. Keep the man, clothes, mat, furniture, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his hands on exactly the same spot on the table edge and his heels on exactly the same spot on the floor. Change only his body height: he pulls himself UP to the top of the inverted row, elbows bent and pointing toward his feet, chest almost touching the underside of the table, body still one straight line from shoulders to heels, hips lifted off the floor. No text.",
+  "submitId": "20250500-a927-4fed-ae24-7b95f8852786",
+  "resourceId": "bd365f6c-aabf-403c-bc75-dab9aa4e29b7",
+  "state": "succeeded"
+ },
+ "lyinglegT_A": {
+  "nodeId": "node_yekr2fa8yw",
+  "prompt": "Edit {{node:node_ymdrqfgw28}}. Keep the man, clothes, mat, furniture, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his head, back, hips and arms exactly where they are on the mat. Change only his legs: he raises both legs, straight and together, until they point straight UP at the ceiling, 90 degrees to the floor, lower back still flat on the mat. No text.",
+  "submitId": "c065d393-35da-4069-a309-2b5893b4d3ac",
+  "resourceId": "d24cffe7-b53f-400f-8887-9d5b50ade3b5",
+  "state": "succeeded"
+ },
+ "revflyT_A": {
+  "nodeId": "node_nc9zf6vyd7",
+  "prompt": "Edit {{node:node_t67ytwwh3a}}. Keep the man, clothes, mat, furniture, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his feet, legs, hips and flat bent-over back exactly where they are. Change only his arms: he raises both arms out to the SIDES to shoulder height, elbows slightly bent, small dumbbells level with his back, shoulder blades squeezed together, like opening wings. No text.",
+  "submitId": "980a1a7a-6a49-465c-8c04-227e18096b73",
+  "resourceId": "ef49a155-3f32-4228-8856-6bec3268125c",
+  "state": "succeeded"
+ },
+ "jacksC_A": {
+  "nodeId": "node_009m8gb4gp",
+  "prompt": "Edit {{node:node_50vgtzgd7c}}. Keep the man, clothes, mat, furniture, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep him in the same spot on the mat. Change only his arms and legs: CLOSED position of a jumping jack, feet together, standing tall, both arms straight down by his sides. No text.",
+  "submitId": "2541f4b9-95db-4f92-a086-70518315f3bb",
+  "resourceId": "e271037d-dd78-45f3-85f4-062e5c6059ea",
+  "state": "succeeded"
+ },
+ "dbrow2_A": {
+  "nodeId": "node_9jph7nrak6",
+  "prompt": "Instructional illustration for a training app. Image 1 {{node:node_d40yr96vwn}}: use only for the man, his grey t-shirt and dark shorts, the grey exercise mat, the plain off-white background and the flat vector style. Image 2 {{res:ec99ee6e-acce-4de6-a581-497d4c99d9a2}}: use only for the body position and camera angle. Do not copy its gym, bench, person, logo or text. Pure side view, he faces RIGHT. One-arm dumbbell row using a simple wooden stool-height chair seen from the side, the chair placed directly UNDER his chest. His LEFT knee rests on the back part of the chair seat and his LEFT hand rests flat on the front part of the same chair seat, arm straight. His RIGHT foot stands on the floor behind the chair. His back is flat and parallel to the floor. His RIGHT arm hangs straight down beside the chair, on the near side, holding one dumbbell with the palm facing his body; the dumbbell hangs in the air below his shoulder, not touching anything. Exactly two arms, two legs. Full body visible. No text.",
+  "submitId": "a37e26df-a5c7-4bc5-816f-615eecaf84f5",
+  "resourceId": "56c82ea3-462f-42a2-b984-ba66c9c7f89a",
+  "state": "succeeded"
+ },
+ "tablerowT_B": {
+  "nodeId": "node_1ke9syrcg3",
+  "prompt": "Edit {{node:node_kzn5sd2fzp}}. Keep the man, clothes, mat, furniture, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his hands on exactly the same spot on the table edge and his heels on exactly the same spot on the floor. Change only his body height: he pulls himself UP to the top of the inverted row, elbows bent and pointing toward his feet, chest almost touching the underside of the table, body still one straight line from shoulders to heels, hips lifted off the floor. No text.",
+  "submitId": "fcda8584-aed8-4e0b-ab16-b8333bd78736",
+  "resourceId": "9226c9e7-24b7-4c7f-bc00-9b8ce44a9b5b",
+  "state": "succeeded"
+ },
+ "lyinglegT_B": {
+  "nodeId": "node_ehtvwpfjmd",
+  "prompt": "Edit {{node:node_ymdrqfgw28}}. Keep the man, clothes, mat, furniture, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his head, back, hips and arms exactly where they are on the mat. Change only his legs: he raises both legs, straight and together, until they point straight UP at the ceiling, 90 degrees to the floor, lower back still flat on the mat. No text.",
+  "submitId": "24a099a9-1374-4434-b62a-9cace42b5908",
+  "resourceId": "0b3f1ff8-d4ed-4011-9c66-f16134d7ef78",
+  "state": "succeeded"
+ },
+ "revflyT_B": {
+  "nodeId": "node_ht6m5cxbn5",
+  "prompt": "Edit {{node:node_t67ytwwh3a}}. Keep the man, clothes, mat, furniture, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his feet, legs, hips and flat bent-over back exactly where they are. Change only his arms: he raises both arms out to the SIDES to shoulder height, elbows slightly bent, small dumbbells level with his back, shoulder blades squeezed together, like opening wings. No text.",
+  "submitId": "cb285e6f-3de1-4d39-a6f8-fb06a247cb3e",
+  "resourceId": "2c6cda0d-d28c-4fec-bcce-a9da71e5da1b",
+  "state": "succeeded"
+ },
+ "jacksC_B": {
+  "nodeId": "node_51ssrea6jm",
+  "prompt": "Edit {{node:node_50vgtzgd7c}}. Keep the man, clothes, mat, furniture, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep him in the same spot on the mat. Change only his arms and legs: CLOSED position of a jumping jack, feet together, standing tall, both arms straight down by his sides. No text.",
+  "submitId": "359fab13-2b6f-4326-a06f-3bf59510b626",
+  "resourceId": "66501623-bff5-4651-bd19-1370e7528626",
+  "state": "succeeded"
+ },
+ "dbrow2_B": {
+  "nodeId": "node_bwjdfwb2tb",
+  "prompt": "Instructional illustration for a training app. Image 1 {{node:node_d40yr96vwn}}: use only for the man, his grey t-shirt and dark shorts, the grey exercise mat, the plain off-white background and the flat vector style. Image 2 {{res:ec99ee6e-acce-4de6-a581-497d4c99d9a2}}: use only for the body position and camera angle. Do not copy its gym, bench, person, logo or text. Pure side view, he faces RIGHT. One-arm dumbbell row using a simple wooden stool-height chair seen from the side, the chair placed directly UNDER his chest. His LEFT knee rests on the back part of the chair seat and his LEFT hand rests flat on the front part of the same chair seat, arm straight. His RIGHT foot stands on the floor behind the chair. His back is flat and parallel to the floor. His RIGHT arm hangs straight down beside the chair, on the near side, holding one dumbbell with the palm facing his body; the dumbbell hangs in the air below his shoulder, not touching anything. Exactly two arms, two legs. Full body visible. No text.",
+  "submitId": "01caa7f2-93c4-4e81-ba1a-568d5020b0af",
+  "resourceId": "be505ae4-15bd-4075-854d-460597863581",
+  "state": "succeeded"
+ },
+ "dbrow3_A": {
+  "nodeId": "node_989v22475y",
+  "prompt": "Instructional illustration for a training app. Image 1 {{node:node_d40yr96vwn}}: use only for the man, his grey t-shirt and dark shorts, the grey exercise mat, the plain off-white background and the flat vector style. Image 2 {{res:ec99ee6e-acce-4de6-a581-497d4c99d9a2}}: use only as a rough guide to the exercise. Do not copy its gym, bench, person, logo or text. Three-quarter view from in front and to his RIGHT side, camera at chest height. One-arm dumbbell row with a plain wooden chair: his LEFT knee and LEFT hand rest on the chair seat, back flat and nearly parallel to the floor, RIGHT foot on the floor. His RIGHT arm hangs straight down OUTSIDE the chair, clearly beside it and closest to the camera, holding one dumbbell with the palm facing his body; the dumbbell hangs in open space next to the chair, well away from the seat. Exactly two arms and two legs. Full body and the whole chair visible. No text.",
+  "submitId": "1e3882b2-68e9-4f11-a929-b03c0b4a1f8a",
+  "resourceId": "7c7bd9cb-ac08-4323-9d05-cff634279062",
+  "state": "succeeded"
+ },
+ "revfly2_A": {
+  "nodeId": "node_g8gvj9k1kq",
+  "prompt": "Instructional illustration for a training app. Image 1 {{node:node_d40yr96vwn}}: use only for the man, his grey t-shirt and dark shorts, the grey exercise mat, the plain off-white background and the flat vector style. Image 2 {{res:c255953f-7d77-4f9c-bea6-650a2b47fbbc}}: use only as a rough guide to the exercise. Do not copy its gym, bench, person, logo or text. FRONT view, he faces the viewer. Start of a bent-over reverse fly: feet hip-width, knees slightly bent, hips pushed back, back flat and bent forward so his chest faces the floor and we see the top of his head and shoulders. Both arms hang straight down below his shoulders holding small light dumbbells, palms facing each other, elbows slightly bent. Barefoot on the mat. Full body visible. No text.",
+  "submitId": "fdc79448-4f5a-4b13-9622-890b4098d134",
+  "resourceId": "b19ac53e-fde1-4870-968e-dbf67385ded7",
+  "state": "succeeded"
+ },
+ "dbrow3_B": {
+  "nodeId": "node_y0rqx2x8gp",
+  "prompt": "Instructional illustration for a training app. Image 1 {{node:node_d40yr96vwn}}: use only for the man, his grey t-shirt and dark shorts, the grey exercise mat, the plain off-white background and the flat vector style. Image 2 {{res:ec99ee6e-acce-4de6-a581-497d4c99d9a2}}: use only as a rough guide to the exercise. Do not copy its gym, bench, person, logo or text. Three-quarter view from in front and to his RIGHT side, camera at chest height. One-arm dumbbell row with a plain wooden chair: his LEFT knee and LEFT hand rest on the chair seat, back flat and nearly parallel to the floor, RIGHT foot on the floor. His RIGHT arm hangs straight down OUTSIDE the chair, clearly beside it and closest to the camera, holding one dumbbell with the palm facing his body; the dumbbell hangs in open space next to the chair, well away from the seat. Exactly two arms and two legs. Full body and the whole chair visible. No text.",
+  "submitId": "d4e75f81-c987-4924-b8a6-9f8f32ddda56",
+  "resourceId": "fb3c448a-3047-4401-beba-a7936ac5df37",
+  "state": "succeeded"
+ },
+ "revfly2_B": {
+  "nodeId": "node_c73a1t7jby",
+  "prompt": "Instructional illustration for a training app. Image 1 {{node:node_d40yr96vwn}}: use only for the man, his grey t-shirt and dark shorts, the grey exercise mat, the plain off-white background and the flat vector style. Image 2 {{res:c255953f-7d77-4f9c-bea6-650a2b47fbbc}}: use only as a rough guide to the exercise. Do not copy its gym, bench, person, logo or text. FRONT view, he faces the viewer. Start of a bent-over reverse fly: feet hip-width, knees slightly bent, hips pushed back, back flat and bent forward so his chest faces the floor and we see the top of his head and shoulders. Both arms hang straight down below his shoulders holding small light dumbbells, palms facing each other, elbows slightly bent. Barefoot on the mat. Full body visible. No text.",
+  "submitId": "d121d0af-60b5-4bc4-a926-b058e9bdbe0d",
+  "resourceId": "abf00646-af7f-4475-860b-e4c50e66973d",
+  "state": "succeeded"
+ },
+ "dbrowT_A": {
+  "nodeId": "node_z0z7fn5ada",
+  "prompt": "Edit {{node:node_989v22475y}}. Keep the man, clothes, mat, chair, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his knee and left hand on the chair seat, his standing foot and his flat back exactly where they are. Change only his RIGHT arm: he rows the dumbbell UP, elbow bent and pulled back past his ribs toward his hip, elbow pointing at the ceiling, the dumbbell now beside his lower ribs, palm still facing his body. No text.",
+  "submitId": "ca56afb4-770c-4ad1-bb24-1508d232cc28",
+  "resourceId": "98436a75-434c-4cb2-8816-e7bb2c9bd254",
+  "state": "succeeded"
+ },
+ "revflyT2_A": {
+  "nodeId": "node_5e9gtqzb3w",
+  "prompt": "Edit {{node:node_c73a1t7jby}}. Keep the man, clothes, mat, chair, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his feet, legs, hips, bent-over back and head exactly where they are. Change only his arms: he raises BOTH arms straight out to the LEFT and RIGHT sides up to shoulder height, elbows slightly bent, making a wide T shape, small dumbbells level with his shoulders, palms facing the floor. No text.",
+  "submitId": "f5d3900a-04ba-4dbc-90c3-45fcecdfb8a4",
+  "resourceId": "d16ae4c3-2352-4211-ac0e-aee0ec7e5d72",
+  "state": "succeeded"
+ },
+ "dbrowT_B": {
+  "nodeId": "node_d006jq6py4",
+  "prompt": "Edit {{node:node_989v22475y}}. Keep the man, clothes, mat, chair, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his knee and left hand on the chair seat, his standing foot and his flat back exactly where they are. Change only his RIGHT arm: he rows the dumbbell UP, elbow bent and pulled back past his ribs toward his hip, elbow pointing at the ceiling, the dumbbell now beside his lower ribs, palm still facing his body. No text.",
+  "submitId": "f7ff77bc-653d-42d4-8fcf-65f3d9f4b1d5",
+  "resourceId": "468abeb2-b04a-42b7-9350-9b0f318efcd5",
+  "state": "succeeded"
+ },
+ "revflyT2_B": {
+  "nodeId": "node_36c48n6zhm",
+  "prompt": "Edit {{node:node_c73a1t7jby}}. Keep the man, clothes, mat, chair, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his feet, legs, hips, bent-over back and head exactly where they are. Change only his arms: he raises BOTH arms straight out to the LEFT and RIGHT sides up to shoulder height, elbows slightly bent, making a wide T shape, small dumbbells level with his shoulders, palms facing the floor. No text.",
+  "submitId": "3e47874c-8e5d-43d7-8d1d-725a4210d74c",
+  "resourceId": "146ec2c1-3777-4e11-a4ef-b6285464bee9",
+  "state": "succeeded"
  }
 }

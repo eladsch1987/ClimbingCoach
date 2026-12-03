@@ -199,7 +199,7 @@ function gripSVG(kind) {
 }
 const GRIP_OF = { "Half crimp": "half", "Open hand": "open", "3-finger drag": "drag" };
 
-const ANIM = new Set(["facepull","frog","ninety","couch","couchR","squat","pancake","rope","scap","pullup","ringrow","tuck","dips","hollow","extrot","pushup","ringpush","pike","ohp","split","sideplank","ytw","scappush","lockoff","knees","pikeel","bulg"]);
+const ANIM = new Set(["facepull","frog","ninety","couch","couchR","squat","pancake","rope","scap","pullup","ringrow","tuck","dips","hollow","extrot","pushup","ringpush","pike","ohp","split","sideplank","ytw","scappush","lockoff","knees","pikeel","bulg","dbrow","tablerow","lyingleg","jacks","revfly"]);
 function animImg(k) { return `<img src="anim/${k}.webp" alt="" class="anim">`; }
 function picHTML(k) { return ANIM.has(k) ? animImg(k) : PHOTOS[k] ? PHOTOS[k].map(src => `<img src="${src}" alt="" loading="lazy">`).join("") : PICS[k]; }
 const HIP_CUES = {"frog": "On forearms and knees. Knees wide, shins out to the sides, ankles in line with knees. Slowly push your hips back until you feel the inner thighs.", "ninety": "Sit with both knees bent 90°: front shin across in front of you, back shin out to the side and behind. Sit tall. Lift both knees and swing them to the other side = 1 switch.", "couch": "Back knee on a cushion close to the wall or couch, back shin up the wall. Front foot forward. Squeeze the back-leg glute, torso upright. Feel the front of the hip and thigh.", "squat": "Feet shoulder-width, toes slightly out, heels down. Sit as low as is comfortable, chest up, elbows gently pushing the knees out. Hold a pole if you need to.", "pancake": "Sit with legs wide and straight, toes up. Sit tall, then walk your hands forward, bending at the hips without rounding your back. Centre, then over the left leg, then the right."};
@@ -333,6 +333,26 @@ const EX = {
     cues: ["Back foot laces-down on a bench, front foot a big step forward", "3 s down: back knee drops straight toward the ground", "Front heel stays flat, front knee over the middle of the foot", "Hands on hips; stand all the way up"],
     mistake: "Front foot too close to the bench, so the heel lifts and the knee shoots forward.",
     video: ["oGTVhFgRnes", "Bodyweight Bulgarian Split Squat (Torokhtiy)"], q: "bodyweight bulgarian split squat" },
+  dbrow: { g: "pull", name: "One-arm dumbbell row (swap for ring rows)", dose: "3 × 12–15 each arm",
+    cues: ["Left knee and left hand on a chair, back flat", "Palm facing in, no twisting (wrist-friendly)", "Pull the elbow back toward your hip, squeeze the shoulder blade", "3 s down; 8 kg is light, so the slow lowering is the work"],
+    mistake: "Pulling the elbow up toward the shoulder, or twisting the torso to lift.",
+    video: ["S_kOe9mOLlg", "How to Do a Single Arm Dumbbell Row"], q: "one arm dumbbell row form" },
+  tablerow: { g: "pull", name: "Table rows (swap for ring rows)", dose: "3 × 8–10",
+    cues: ["Only a sturdy table that can't tip or slide", "Hands on the edge shoulder-width, body straight from shoulders to heels", "Pull the chest to the table, 3 s down", "Easier: bend the knees, feet flat"],
+    mistake: "Hips sagging toward the floor.",
+    video: ["6NTruShwwKk", "How to Do Inverted Rows with a Table"], q: "inverted row under table" },
+  lyingleg: { g: "core", name: "Lying leg raises (swap for hanging knee raises)", dose: "3 × 10–12",
+    cues: ["No grip needed, good when forearms are tired", "Lower back pressed into the floor", "Legs to vertical, lower slowly, stop before the back arches", "Easier: bend the knees"],
+    mistake: "Lower back lifting off the floor at the bottom.",
+    video: ["sY2ZgV2Sj_s", "Lying Leg Raise: Form, Tips & Common Mistakes"], q: "lying leg raise form" },
+  jacks: { g: "warmup", name: "Jumping jacks (swap for jump rope)", dose: "4 × 30 s on / 30 s off",
+    cues: ["Indoor option when there's no room to skip", "Light on the balls of the feet, knees soft", "Arms overhead as the feet go wide"],
+    mistake: "Landing flat-footed and heavy.",
+    video: ["Nm3cNG94bEs", "Jumping Jacks (Exercise Library)"], q: "jumping jacks form" },
+  revfly: { g: "shoulder", name: "Bent-over reverse fly (swap for face pulls)", dose: "2 × 12–15, light",
+    cues: ["Light dumbbells (1.25–2.5 kg), palms facing in", "Hinge forward, back flat, knees soft", "Raise the arms out to the sides to shoulder height, squeeze the shoulder blades", "Slow down, no swinging"],
+    mistake: "Going heavy and swinging the torso.",
+    video: ["xXIMFBUid3c", "Bent Over Dumbbell Reverse Fly"], q: "bent over reverse fly form" },
   hips: { g: "legs", name: "Hip mobility circuit", dose: "10 min",
     cues: ["Relaxed breathing; ease into each position, no forcing", "Good for climbing: high steps, heel hooks, getting hips close to the wall"],
     mistake: "Bouncing into stretches.",
