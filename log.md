@@ -23,6 +23,7 @@ Effort: easy / moderate / hard. Fingers/elbows/shoulders: 0–10 pain or "ok". N
 | 2026-11-29 | 2 | Climb (mixed) | — | — | — | — | — | "Climbing was good". ~1,900 kcal, logging everything |
 | 2026-11-30 | 3 | Rest | — | — | — | — | 72.3 (morning) | Waist ~89–90 cm (vs 91 on 28 Nov; likely measurement noise) |
 | 2026-12-03 | 3 | Park A, home (45 min; dumbbell row swapped for ring rows, rain) | — | — | 0 | R wrist 1/10 | 71.9 (morning) | Good |
+| 2026-12-04 | 3 | Park B, no weights (no rings: rain) | — | — | — | — | — | Wrist score not given. Said two pike variants back to back felt odd → app: single feet-up pike 4×5–8 |
 
 ## Benchmarks
 | Date | Max pull-ups | 20 mm BW hang (s) | 20 mm max hang (% BW) | Weighted pull-up 2RM | Front lever | Hardest send |
