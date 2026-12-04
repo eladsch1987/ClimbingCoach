@@ -1,14 +1,13 @@
 ---
-saved-at: 2026-11-24T17:35:29Z
-saved-at-sha: 8bd805b
+saved-at: 2026-12-04T20:01:09Z
+saved-at-sha: efa8c09
 saved-at-branch: claude/festive-johnson-53hwwe
 saved-from-cwd: /home/user/ClimbingCoach
 ---
 
-- **Pick up:** keep coaching Elad per `CLAUDE.md`. Week 2 (started Mon 2026-11-23). Tue 24: he planned Park B, **no-weights version** ("Park B, no weights" in the app, with Time picker), at the park, maybe late. Ask how it went (wrist 0–10, forearms were tight on 24th) and log it. Week plan given: Wed Abrahangs or rest/mobility, **Thu 26 climb (mixed format)**, Fri recovery (no grip), Sat Park A, Sun rest.
-- **Ask/collect:** waist at navel (morning, fasted; asked to measure 24th; not yet received). Week-1 weigh-in avg ~72.2 (72.3, 72.3, 72). 2-week weight check is due ~Sun 29 Nov; creatine water may mask loss: don't cut calories before then. Physio still to book for the right wrist (ECU): ask, and have it checked dynamically for subluxation/clicking.
-- **Read first:** `log.md`, `coach-rules.md` (State: ECU rules), `athlete.md`.
-- **Open questions:** creatine capsules vs grams (0.5 g/capsule; target 5 g = 10 capsules) still unanswered. Protein target 140 g from week 2. Calories ~2,000 training / ~1,750 rest. Spotify ducking fix untested on his phone.
-- **Constraints:** wrist ≤2/10; no loaded pronation/supination; no right-hand underclings/slopers/wide pinches; Phase 1: 1 climb/week, projects ≤V5, ≤5–6 attempts, no full crimp. He uses push-up handles for pike push-ups (approved, neutral wrist).
-- **App:** https://climbing-coach-eladsch.vercel.app/ — after edits: `python3 tools/build_site.py`, commit, push branch + `main`, deploy Vercel project `climbing-coach` (team `eladsch`) with gitSource sha. Exercise variants use `like:` in `EX` (voice cue fallback). New anims: `anim/pikeel.webp`, `anim/bulg.webp`. Keep raw generated PNGs out of the repo (scratchpad only). `exercise-guide.html` claude.ai artifact not republished since these changes; republish if he uses that link.
-- **Offered, never set up:** daily 07:40 check-in scheduled task.
+- **Pick up:** keep coaching Elad per `CLAUDE.md`. Week 3 (Mon 30 Nov). This week so far: Mon rest, Thu 3 Dec Park A (wrist 1), Fri 4 Dec Park B with weights (wrist 1). **Sat 5 Dec = climb (mixed)**, Sun 6 = full rest. Ask how the climb went (fingers + right wrist 0–10) and log it. Next week (wk 4) is the lighter end of Phase 1; tell him at the start of it.
+- **Read first:** `log.md`, `coach-rules.md` (State: calories from wk 3, ECU wrist rules).
+- **Weight:** cut started 30 Nov (~1,900 training / ~1,650 rest, that's the floor). 71.9 on 3 Dec = first reading under 72. Next 2-week check on the 7-day average ~13 Dec; weekly waist Sat morning at the navel (baseline 91 cm).
+- **Constraints:** wrist ≤2/10; no loaded pronation/supination; no right-hand underclings/slopers/wide pinches. Phase 1: 1 climb/wk (2nd allowed wk 3–4 only if pain-free), projects ≤V5, ≤5–6 attempts, no full crimp. Don't invent log rows for unreported days (1–2 Dec are unreported).
+- **App:** https://climbing-coach-eladsch.vercel.app/ — after edits: `python3 tools/build_site.py`, commit, push branch + `main` (fast-forward), deploy Vercel project `climbing-coach` (team `eladsch`) with gitSource sha. Has an in-app exercise swap (⇄, SWAP_GROUPS). Park B no-weights now has one pike exercise (feet-up, 4×5–8). OHP start frame fixed 4 Dec. For any image work follow the exercise-illustration skill; raw PNGs stay in scratchpad.
+- **Open:** physio booking for the right wrist (ECU) still not confirmed; voice cues for the new swap exercises and a daily 07:40 check-in were offered, not requested.
