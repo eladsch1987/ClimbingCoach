@@ -22,8 +22,8 @@ Effort: easy / moderate / hard. Fingers/elbows/shoulders: 0–10 pain or "ok". N
 | 2026-11-28 | 2 | Waist measurement (climb planned, done Sun instead) | — | — | — | — | 72.3 (morning) | Waist 91 cm at navel (baseline). Waist/height 0.55. Creatine: switched to powder, 5 g/day. Weigh-ins 19–28 Nov flat (avg ~72.2) → calories −100 from week 3 |
 | 2026-11-29 | 2 | Climb (mixed) | — | — | — | — | — | "Climbing was good". ~1,900 kcal, logging everything |
 | 2026-11-30 | 3 | Rest | — | — | — | — | 72.3 (morning) | Waist ~89–90 cm (vs 91 on 28 Nov; likely measurement noise) |
-| 2026-12-03 | 3 | Park A, home (45 min; dumbbell row swapped for ring rows, rain) | — | — | 0 | R wrist 1/10 | 71.9 (morning) | Good |
-| 2026-12-04 | 3 | Park B, home (with weights; push-ups on handles, hanging leg raises) | — | — | — | R wrist 1/10 | — | Done |
+| 2026-12-03 | 3 | Park A, home (45 min; dumbbell row swapped for ring rows, rain) | — | — | 0; R wrist 1/10 | — | 71.9 (morning) | Good |
+| 2026-12-04 | 3 | Park B, home (with weights; push-ups on handles, hanging leg raises) | — | — | R wrist 1/10 | — | — | Done |
 
 ## Benchmarks
 | Date | Max pull-ups | 20 mm BW hang (s) | 20 mm max hang (% BW) | Weighted pull-up 2RM | Front lever | Hardest send |

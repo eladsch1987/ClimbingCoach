@@ -5,16 +5,17 @@
 - **Current phase:** 1 (Re-entry)
 - **Climbing sessions/week right now:** 1
 - **Phase extensions so far:** none
+- **Review 2026-12-04 (see `reviews/2026-12-04-full-review.md`):** Abrahangs done 1× in 3 weeks → target now ≥3/week (start of every home Park session + 1–2 standalone). Week 4 = benchmark week (max pull-ups) at normal volume, no deload. Phase 2 order: 2nd climb in weeks 5–6; density/repeaters from week 7 only after 2 consecutive weeks of ≥3 Abrahangs. Physio for the right wrist still not booked: ask until it is.
 - **Calories (from week 3, Mon 2026-11-30):** 2-week check: weight flat at ~72.2 kg (19–28 Nov) → −100 kcal: ~1,900 training / ~1,650 rest (≈1,750–1,800 average; that's the floor, don't go lower). Next change only by tightening tracking accuracy. Baseline waist 91 cm (28 Nov). Creatine 5 g powder/day from 28 Nov.
-- **Notes:** Week 0 = Thu 2026-11-12 → Sun 2026-11-15: baseline tests (max pull-ups, 20 mm BW hang capped at 15 s, morning weight + waist), learn Abrahangs on the new board, one easy climb if available. Right wrist ECU: ultrasound 16 Nov = mild ECU tenosynovitis (no tear, no effusion). Rules until physio: wrist pain ≤2/10, push-ups on fists/handles (neutral wrist) instead of flat-palm/pike when it's >2, no loaded twisting, avoid right-hand underclings/slopers/wide pinches. Earlier note: reverse wrist curls light on the right (1.25–2.5 kg), no pronation/supination with load on the right until pain-free.
+- **Notes:** Week 0 = Thu 2026-11-12 → Sun 2026-11-15: baseline tests (max pull-ups, 20 mm BW hang capped at 15 s, morning weight + waist), learn Abrahangs on the new board, one easy climb if available. Right wrist ECU: ultrasound 16 Nov = mild ECU tenosynovitis (no tear, no effusion). Rules until physio: wrist pain ≤2/10, push-ups on fists/handles (neutral wrist) instead of flat-palm/pike when it's >2, no loaded twisting, avoid right-hand underclings/slopers/wide pinches/gastons. Riskiest position for the ECU: load + palm up (supination) + wrist bent + ulnar deviation. Clicking on rotation may be subsheath instability: physio should check it dynamically. Earlier note: reverse wrist curls light on the right (1.25–2.5 kg), no pronation/supination with load on the right until pain-free.
 
 Week number = floor((today − start) / 7) + 1.
 
 ## Phase calendar (16 weeks)
 | Weeks | Phase | Climbing | Fingers | Strength |
 |---|---|---|---|---|
-| 1–4 (wk 4 lighter) | 1. Re-entry | 1×/wk; 2nd allowed wk 3–4 if pain-free | Abrahangs 4–6×/wk | Park A/B, rebuild pull-up reps |
-| 5–8 (wk 8 deload) | 2. Build | 2×/wk; start V4 projecting | Density hangs or 7:3 repeaters 1–2×/wk + Abrahangs | Pull-ups toward 5×5; tuck front lever |
+| 1–4 (wk 4 = pull-up test, normal volume) | 1. Re-entry | 1×/wk; 2nd allowed wk 3–4 if pain-free | Abrahangs ≥3×/wk (4–6 ideal) | Park A/B, rebuild pull-up reps |
+| 5–8 (wk 8 deload) | 2. Build | 2×/wk from wk 5; start V4 projecting | Abrahangs ≥3×/wk; density hangs or 7:3 repeaters 1×/wk from wk 7 (only after 2 wks of ≥3 Abrahangs) | Pull-ups toward 5×5; tuck front lever |
 | 9–12 (wk 12 deload) | 3. Strength | 2–3×/wk; limit bouldering V4–V5 | MaxHangs 1–2×/wk | Weighted pull-ups 5→8→13 kg; lock-offs |
 | 13–16 (wk 16 test) | 4. Perform | 2–3×/wk; projecting | MaxHangs 1×/wk, taper | Maintain (2 fewer sets) |
 
@@ -26,6 +27,7 @@ Deload week = ~50% volume, no max efforts. Test weeks: 0, 8, 16 (see benchmarks 
 - **3rd climbing day/week:** only if fingers quiet, sleep good (7+ h most nights), and performance not dropping.
 - Gate not met → extend the current phase by one week, note it under State.
 - Change **one variable at a time**: don't add a climbing day, a new hangboard protocol and more pull-up volume in the same week.
+- **When the week is short on time, drop in this order:** Park B → Park A → Abrahangs → climb (the climb is the last thing to go).
 
 ## Daily decision rules (apply in this order)
 1. **Red flag** (pop, swelling, bruising, sharp localised finger pain, pain that changes how he grips) → no climbing/fingers; tell him to see a hand/climbing physio.
@@ -53,11 +55,14 @@ No full crimp on the board, no two-finger pockets or monos, no edges <15 mm, no 
 - **Rest:** walk + optional 10-min mobility.
 
 ## Nutrition defaults
-- ~1,850 kcal/day average: ~2,000 on climbing/strength days, ~1,750 on rest days. Never below ~1,750 average.
-- Protein 140–160 g/day in 4 feedings of 35–40 g (vegetarian: skyr, cottage cheese, eggs, whey, tofu, tempeh, seitan, legumes).
+- **Current targets (from 30 Nov):** ~1,900 kcal training days / ~1,650 rest days (≈1,750–1,800 average). This is the floor: don't cut further.
+- **Before any further cut, use these in order:** (1) weigh calorie-dense foods on a kitchen scale (oil, tahini, nuts, cheese, bread; photo apps under-count ~300 kcal/meal); (2) a daily step floor of ~8,000; (3) only then calories, and never below the floor.
+- **Weigh every morning** (after the toilet, before food). Use the 7-day average (≥5 weigh-ins/week); waist at the navel weekly (Sat).
+- Protein ≥130 g/day, aim 140–150 g. The daily total matters more than the split (vegetarian: skyr, cottage cheese, eggs, whey, tofu, tempeh, seitan, legumes).
 - Carbs before and after climbing. Never train fasted.
-- Every 2 weeks, check the 7-day average weight: <0.3 kg/week loss → −100–150 kcal; >0.8 kg/week or performance/sleep dropping → +150–200 kcal.
-- Creatine 3–5 g/day (expect +0.5–1 kg water early); B12; vitamin D only if tested low.
+- Every 2 weeks, check the 7-day average weight: <0.3 kg/week loss → apply the levers above in order; >0.8 kg/week or performance/sleep dropping → +150–200 kcal.
+- **Realistic weight projection (review 4 Dec):** ~66–67 kg at week 16, 64 around weeks 20–22. Reassess at week 12. The climbing goal doesn't depend on hitting 64 by March.
+- Creatine 3–5 g/day (expect +0.5–1 kg water early); B12; vitamin D only if tested low. Blood test (B12, ferritin, vitamin D) recommended.
 - Consider a 1–2-week maintenance "diet break" around week 12 if energy, sleep or performance dip.
 
 ## Warning signs → back off
