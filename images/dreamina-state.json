@@ -1374,5 +1374,19 @@
   "submitId": "3e47874c-8e5d-43d7-8d1d-725a4210d74c",
   "resourceId": "146ec2c1-3777-4e11-a4ef-b6285464bee9",
   "state": "succeeded"
+ },
+ "ohpD2_A": {
+  "nodeId": "node_5rbtrpbpnx",
+  "prompt": "Edit {{node:node_zcergvk740}}. Keep the man, clothes, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his feet, legs, torso, head and left arm hanging relaxed at his side exactly unchanged. Change only his right arm: it is lowered to the START position of a dumbbell shoulder press. The dumbbell rests just above his right shoulder, beside his jaw. His right elbow is bent about 90 degrees and points DOWN toward the floor, directly under his wrist, forearm vertical. Neutral grip: palm faces his head, the dumbbell handle runs front to back, his fist wraps the middle of the handle. It is ONE ordinary hex dumbbell with exactly TWO heads, one at each end of a short handle, the same dumbbell as in the original image. Wrist straight. No text.",
+  "submitId": "36f637e2-8d9a-4adb-8329-58a78bf4220b",
+  "resourceId": "e9e740ed-65f5-4b42-83a7-a10b2dde8388",
+  "state": "succeeded"
+ },
+ "ohpD2_B": {
+  "nodeId": "node_agpkcbsagx",
+  "prompt": "Edit {{node:node_zcergvk740}}. Keep the man, clothes, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his feet, legs, torso, head and left arm hanging relaxed at his side exactly unchanged. Change only his right arm: it is lowered to the START position of a dumbbell shoulder press. The dumbbell rests just above his right shoulder, beside his jaw. His right elbow is bent about 90 degrees and points DOWN toward the floor, directly under his wrist, forearm vertical. Neutral grip: palm faces his head, the dumbbell handle runs front to back, his fist wraps the middle of the handle. It is ONE ordinary hex dumbbell with exactly TWO heads, one at each end of a short handle, the same dumbbell as in the original image. Wrist straight. No text.",
+  "submitId": "bd5b651c-c98d-45b1-b8b4-44a5fee24ba6",
+  "resourceId": "c7161abd-daeb-4dd0-bc00-e0547113bd84",
+  "state": "succeeded"
  }
 }
