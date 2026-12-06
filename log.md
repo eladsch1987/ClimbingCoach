@@ -24,6 +24,7 @@ Effort: easy / moderate / hard. Fingers/elbows/shoulders: 0–10 pain or "ok". N
 | 2026-11-30 | 3 | Rest | — | — | — | — | 72.3 (morning) | Waist ~89–90 cm (vs 91 on 28 Nov; likely measurement noise) |
 | 2026-12-03 | 3 | Park A, home (45 min; dumbbell row swapped for ring rows, rain) | — | — | 0; R wrist 1/10 | — | 71.9 (morning) | Good |
 | 2026-12-04 | 3 | Park B, home (with weights; push-ups on handles, hanging leg raises) | — | — | R wrist 1/10 | — | — | Done |
+| 2026-12-05 | 3 | No climb (outdoor gym closed, rain) | — | — | — | — | — | Hangboard (cheap resin, hung outside) broke in the rain; buying a new one to mount indoors |
 
 ## Benchmarks
 | Date | Max pull-ups | 20 mm BW hang (s) | 20 mm max hang (% BW) | Weighted pull-up 2RM | Front lever | Hardest send |
