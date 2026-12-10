@@ -27,6 +27,7 @@ Effort: easy / moderate / hard. Fingers/elbows/shoulders: 0–10 pain or "ok". N
 | 2026-12-05 | 3 | No climb (outdoor gym closed, rain) | — | — | — | — | — | Hangboard (cheap resin, hung outside) broke in the rain; buying a new one to mount indoors |
 | 2026-12-06 | 3 | Pull-up test + Park A, home (dumbbell rows instead of ring rows) | — | — | — | — | — | **Max strict pull-ups: 9** (7 on 14 Nov). Lock-offs unlocked (8+) → added to Park B |
 | 2026-12-07 | 4 | Rest | — | — | — | — | 71.9 (morning) | |
+| 2026-12-10 | 4 | Park B (first time with lock-offs) | — | — | — | — | 71.6 | Done. 8–9 Dec not reported |
 
 ## Benchmarks
 | Date | Max pull-ups | 20 mm BW hang (s) | 20 mm max hang (% BW) | Weighted pull-up 2RM | Front lever | Hardest send |
