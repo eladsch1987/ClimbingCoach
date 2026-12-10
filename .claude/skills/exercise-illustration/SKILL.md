@@ -59,3 +59,8 @@ Voice cues are ElevenLabs **API** (not the connector — too costly), voice Curt
 - Gemini verification has false negatives (e.g. said a raised back heel was flat). Zoom in yourself before rejecting; reject when both you and Gemini agree, or when it's a real anatomy/position error.
 - Hard for Seedream: small wrist moves (reverse wrist curl: the dumbbell flips to a hammer grip instead of the wrist extending), forearm rotation (pronation/supination), hands with rubber bands, the asymmetric "W" arms. Skip or use a diagram rather than re-rolling.
 - Edits of a position that moves the body relative to fixed equipment (ring push-up bottom) need "the rings stay EXACTLY where they are" or the equipment moves with him.
+
+## Learned 2026-12-10 (band Y-T-W)
+
+- Multi-position moves (Y-T-W): edit every position from ONE start frame (front view) so framing stays fixed; 6 frames (Y start/end, T start/end, W start/end) work. Letter tags are drawn with PIL afterwards (never in-model).
+- Front view + flat loop band worked first try; the band W (elbows to ribs, forearms up) also worked. A wide Y needed explicit numbers ("45° from vertical, hands about twice shoulder width") or the arms barely moved.

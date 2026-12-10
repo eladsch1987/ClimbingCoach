@@ -1416,5 +1416,61 @@
   "submitId": "76d36164-2314-4bbd-8e24-1a21b2bc2c17",
   "resourceId": "b6d42282-518a-4dc6-a410-b3a8c5b72c05",
   "state": "succeeded"
+ },
+ "bandY0_A": {
+  "nodeId": "node_m5x0q4cvzh",
+  "prompt": "Edit {{node:node_0af18mvya5}}. Keep the man, clothes, mat, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his feet, legs, hips, upright torso and head exactly where they are. Change only his arms and the band: START of the Y. Both arms are raised STRAIGHT UP above his head, elbows almost straight, hands about shoulder-width apart directly above his head, palms facing forward, holding the red band slightly taut between his hands above his head. Shoulders down, not shrugged, no back arch. No text.",
+  "submitId": "e78a72b6-2d31-42e7-bd21-5763c96e0195",
+  "resourceId": "6863bfb0-b151-4c8b-942e-aad7dd7f9dfa",
+  "state": "succeeded"
+ },
+ "bandY0_B": {
+  "nodeId": "node_t63qetd2yj",
+  "prompt": "Edit {{node:node_0af18mvya5}}. Keep the man, clothes, mat, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his feet, legs, hips, upright torso and head exactly where they are. Change only his arms and the band: START of the Y. Both arms are raised STRAIGHT UP above his head, elbows almost straight, hands about shoulder-width apart directly above his head, palms facing forward, holding the red band slightly taut between his hands above his head. Shoulders down, not shrugged, no back arch. No text.",
+  "submitId": "e57a1615-92c0-4a74-87bc-5ac2b6644ba5",
+  "resourceId": "f2766119-f347-4795-80ad-f299eff866b0",
+  "state": "succeeded"
+ },
+ "bandW_A": {
+  "nodeId": "node_yjymz3m60h",
+  "prompt": "Edit {{node:node_0af18mvya5}}. Keep the man, clothes, mat, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his feet, legs, hips, upright torso and head exactly where they are. Change only his arms and the band: END position of a band W pull-apart. Both elbows are bent about 90 degrees and pulled DOWN and BACK close to the sides of his ribs, upper arms angled down beside his body; both forearms point UP and slightly OUT to the sides, hands at about shoulder height and wider than his shoulders, palms facing forward. Together the arms form a W shape. The red band is stretched across the front of his upper chest between his hands. Shoulders down, not shrugged. No text.",
+  "submitId": "873f42ef-ad8f-4d70-84f4-37d1b5fe8cf8",
+  "resourceId": "43fa1a8c-74f9-462e-b383-1839982732d1",
+  "state": "succeeded"
+ },
+ "bandW_B": {
+  "nodeId": "node_52hq9t9cm3",
+  "prompt": "Edit {{node:node_0af18mvya5}}. Keep the man, clothes, mat, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his feet, legs, hips, upright torso and head exactly where they are. Change only his arms and the band: END position of a band W pull-apart. Both elbows are bent about 90 degrees and pulled DOWN and BACK close to the sides of his ribs, upper arms angled down beside his body; both forearms point UP and slightly OUT to the sides, hands at about shoulder height and wider than his shoulders, palms facing forward. Together the arms form a W shape. The red band is stretched across the front of his upper chest between his hands. Shoulders down, not shrugged. No text.",
+  "submitId": "a44069ee-3cad-4556-9174-2ed442406860",
+  "resourceId": "84307ff7-ac75-487c-b72c-e85042bde12b",
+  "state": "succeeded"
+ },
+ "bandY1_A": {
+  "nodeId": "node_qrk4hhm14q",
+  "prompt": "Edit {{node:node_m5x0q4cvzh}}. Keep the man, clothes, mat, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his feet, legs, hips, upright torso and head exactly where they are. Change only his arms and the band: END of the Y pull-apart. He pulls the band apart so both arms are spread WIDE and high in a Y shape, each arm straight and angled about 45 degrees out from vertical, hands well above and wider than his shoulders, palms facing forward. The red band is stretched long, straight and taut between his hands above his head. Shoulders down, not shrugged, no back arch. No text.",
+  "submitId": "2a93693c-aa5b-4f8f-8a6a-c2719413ff4e",
+  "resourceId": "8435c7b4-1c1d-4b08-b2aa-8ed93815dd50",
+  "state": "succeeded"
+ },
+ "bandY1_B": {
+  "nodeId": "node_6engany1tf",
+  "prompt": "Edit {{node:node_m5x0q4cvzh}}. Keep the man, clothes, mat, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his feet, legs, hips, upright torso and head exactly where they are. Change only his arms and the band: END of the Y pull-apart. He pulls the band apart so both arms are spread WIDE and high in a Y shape, each arm straight and angled about 45 degrees out from vertical, hands well above and wider than his shoulders, palms facing forward. The red band is stretched long, straight and taut between his hands above his head. Shoulders down, not shrugged, no back arch. No text.",
+  "submitId": "248e9a43-bc6c-4e54-84b2-c2c91692f2fc",
+  "resourceId": "530aa47b-a155-4f1e-8bd4-b57fd4f51d5a",
+  "state": "succeeded"
+ },
+ "bandY2_A": {
+  "nodeId": "node_hrcjpn1j5n",
+  "prompt": "Edit {{node:node_m5x0q4cvzh}}. Keep the man, clothes, mat, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his feet, legs, hips, upright torso and head exactly where they are. Change only his arms and the band: he pulls the band apart into a big letter Y. Both arms stay completely STRAIGHT and swing far OUT to the sides on a diagonal, each arm pointing up and out at 45 degrees, halfway between straight up and straight out to the side. His hands are now very far apart, about twice his shoulder width, high above shoulder level. The red band is stretched very long and taut in a straight line between his hands, above his head. Shoulders down, no back arch. No text.",
+  "submitId": "108d88d3-cdc8-4837-a44c-e8d2a6c1ef4b",
+  "resourceId": "2632a0c6-21a8-410a-983d-eba7406c24e1",
+  "state": "succeeded"
+ },
+ "bandY2_B": {
+  "nodeId": "node_13gczsh7r7",
+  "prompt": "Edit {{node:node_m5x0q4cvzh}}. Keep the man, clothes, mat, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his feet, legs, hips, upright torso and head exactly where they are. Change only his arms and the band: he pulls the band apart into a big letter Y. Both arms stay completely STRAIGHT and swing far OUT to the sides on a diagonal, each arm pointing up and out at 45 degrees, halfway between straight up and straight out to the side. His hands are now very far apart, about twice his shoulder width, high above shoulder level. The red band is stretched very long and taut in a straight line between his hands, above his head. Shoulders down, no back arch. No text.",
+  "submitId": "ceb340f8-fb8c-4c5d-a348-c4380188ee19",
+  "resourceId": "496cfa1a-32ca-41d9-b4bc-4a8c5135c50b",
+  "state": "succeeded"
  }
 }
