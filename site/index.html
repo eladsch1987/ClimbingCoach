@@ -199,6 +199,7 @@ const EX = {
   tablerow: { name: "Table rows (inverted row)", like: "ringrow", vid: "6NTruShwwKk", cue: "Only a sturdy table that can't tip. Lie under it, hold the edge shoulder-width, body straight. Pull your chest to the table, 3 s down. Bend the knees to make it easier." },
   lyingleg: { name: "Lying leg raises", vid: "sY2ZgV2Sj_s", cue: "No grip needed. Lower back pressed into the floor. Lift the legs to vertical, lower slowly and stop before the back arches. Bend the knees to make it easier." },
   jacks:    { name: "Jumping jacks", vid: "Nm3cNG94bEs", cue: "Indoor jump-rope swap. Light and quick on the balls of your feet." },
+  bandytw:  { name: "Band Y-T-W (standing)", vid: "B5pg51YcXiU", cue: "Light band, arms straight, shoulders down. 8 Y: hands start above your head, pull apart into a wide Y. 8 T: hands at shoulder height, pull the band to your chest (picture). 8 W: bend the elbows and pull them down to your ribs. Squeeze the shoulder blades, no back arch." },
   revfly:   { name: "Bent-over reverse fly (light)", vid: "xXIMFBUid3c", cue: "Light dumbbells (1.25–2.5 kg), palms facing in. Hinge until the chest is near parallel, back flat. Raise the arms out to the sides, squeeze the shoulder blades, slow down." },
   easyclimb:{ name: "Easy problems", vid: "", cue: "8–12 problems from V0 up to V3. Silent feet. Then start your session." },
 };
@@ -249,7 +250,7 @@ function gripSVG(kind) {
 }
 const GRIP_OF = { "Half crimp": "half", "Open hand": "open", "3-finger drag": "drag" };
 
-const ANIM = new Set(["facepull","frog","ninety","couch","couchR","squat","pancake","rope","scap","pullup","ringrow","tuck","dips","hollow","extrot","pushup","ringpush","pike","ohp","split","sideplank","ytw","scappush","lockoff","knees","pikeel","bulg","dbrow","tablerow","lyingleg","jacks","revfly"]);
+const ANIM = new Set(["facepull","frog","ninety","couch","couchR","squat","pancake","rope","scap","pullup","ringrow","tuck","dips","hollow","extrot","pushup","ringpush","pike","ohp","split","sideplank","ytw","scappush","lockoff","knees","pikeel","bulg","dbrow","tablerow","lyingleg","jacks","revfly","bandytw"]);
 const LIKE = k => (EX[k] && EX[k].like) || k; // exercise variants reuse the base exercise's picture and voice cue
 function animImg(k) { return `<img src="anim/${k}.webp" alt="" class="anim">`; }
 function picHTML(k) { return ANIM.has(k) ? animImg(k) : PHOTOS[k] ? PHOTOS[k].map(src => `<img src="${src}" alt="" loading="lazy">`).join("") : PICS[k]; }
@@ -428,7 +429,7 @@ const TRIM_STEPS = [
   it => { if (it.type === "circuit" && it.parts.length > 3) it.parts = it.parts.slice(0, 3); if (it.sets > 1 && !ACC.has(it.ex)) it.sets -= 1; },
 ];
 // ---- Exercise swaps: same muscles, different equipment. Chosen in the timer, kept for today only. ----
-const SWAP_GROUPS = [["ringrow", "dbrow", "tablerow"], ["ringpush", "pushup"], ["pike", "pikeel", "ohp"], ["split", "bulg"], ["knees", "lyingleg"], ["rope", "jacks"], ["facepull", "revfly"]];
+const SWAP_GROUPS = [["ringrow", "dbrow", "tablerow"], ["ringpush", "pushup"], ["pike", "pikeel", "ohp"], ["split", "bulg"], ["knees", "lyingleg"], ["rope", "jacks"], ["facepull", "revfly"], ["ytw", "bandytw"]];
 const SWAP_DOSE = {
   ringrow: { target: "10", unit: "reps, 3 s down" }, dbrow: { target: "12–15", unit: "reps each arm, 3 s down" }, tablerow: { target: "8–10", unit: "reps, 3 s down" },
   ringpush: { target: "8–12", unit: "reps" }, pushup: { target: "12–15", unit: "reps on handles, 3 s down" },

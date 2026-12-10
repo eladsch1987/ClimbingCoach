@@ -1388,5 +1388,33 @@
   "submitId": "bd5b651c-c98d-45b1-b8b4-44a5fee24ba6",
   "resourceId": "c7161abd-daeb-4dd0-bc00-e0547113bd84",
   "state": "succeeded"
+ },
+ "bandytw_A": {
+  "nodeId": "node_0af18mvya5",
+  "prompt": "Instructional illustration for a training app. Image 1 {{node:node_009m8gb4gp}}: use only for the man, his grey t-shirt and dark shorts, the grey exercise mat, the plain off-white home background and the flat vector style. Image 2 {{res:e155d691-7926-47d3-9cff-8eec72fe06db}}: use only for the body position and camera angle. Do not copy its gym, wall, person, logo or text. Front view, he faces the viewer. Standing resistance-band pull-apart, START position: feet hip-width apart, knees soft, torso upright. Both arms reach straight forward toward the viewer at shoulder height, parallel to the floor, elbows almost straight. Palms face down, hands about shoulder-width apart, each hand holding one end of a flat red resistance band that is pulled slightly taut between his hands. Shoulders relaxed down, not shrugged. Barefoot on the mat. Full body visible. No text or logos.",
+  "submitId": "687c05b1-3aac-44b9-aa7e-e3984c5a1c0a",
+  "resourceId": "f997f15a-f16d-48b5-be35-90096b1ab27e",
+  "state": "succeeded"
+ },
+ "bandytw_B": {
+  "nodeId": "node_8rnszjybez",
+  "prompt": "Instructional illustration for a training app. Image 1 {{node:node_009m8gb4gp}}: use only for the man, his grey t-shirt and dark shorts, the grey exercise mat, the plain off-white home background and the flat vector style. Image 2 {{res:e155d691-7926-47d3-9cff-8eec72fe06db}}: use only for the body position and camera angle. Do not copy its gym, wall, person, logo or text. Front view, he faces the viewer. Standing resistance-band pull-apart, START position: feet hip-width apart, knees soft, torso upright. Both arms reach straight forward toward the viewer at shoulder height, parallel to the floor, elbows almost straight. Palms face down, hands about shoulder-width apart, each hand holding one end of a flat red resistance band that is pulled slightly taut between his hands. Shoulders relaxed down, not shrugged. Barefoot on the mat. Full body visible. No text or logos.",
+  "submitId": "76913f76-4544-4944-8229-1c16edc6c823",
+  "resourceId": "5d0242c1-00cc-4189-b070-de540c98ab78",
+  "state": "succeeded"
+ },
+ "bandytwT_A": {
+  "nodeId": "node_nw9jq97h1c",
+  "prompt": "Edit {{node:node_0af18mvya5}}. Keep the man, clothes, mat, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his feet, legs, hips, upright torso and head exactly where they are. Change only his arms and the band: END position of the band pull-apart. He pulls the band apart so both arms are spread straight out to the LEFT and RIGHT sides at shoulder height, making a wide T shape, elbows almost straight, palms facing forward toward the viewer. The red band is stretched long and flat horizontally across the front of his chest, touching his chest. Shoulders stay down and relaxed, not shrugged. No text.",
+  "submitId": "e6301df8-1688-4f35-b652-d1537c8fb450",
+  "resourceId": "c474718f-ef75-4e47-bd60-fc7c0950641d",
+  "state": "succeeded"
+ },
+ "bandytwT_B": {
+  "nodeId": "node_6d8shfn7tf",
+  "prompt": "Edit {{node:node_0af18mvya5}}. Keep the man, clothes, mat, background, camera position, framing, lighting and flat vector style exactly unchanged, and keep his feet, legs, hips, upright torso and head exactly where they are. Change only his arms and the band: END position of the band pull-apart. He pulls the band apart so both arms are spread straight out to the LEFT and RIGHT sides at shoulder height, making a wide T shape, elbows almost straight, palms facing forward toward the viewer. The red band is stretched long and flat horizontally across the front of his chest, touching his chest. Shoulders stay down and relaxed, not shrugged. No text.",
+  "submitId": "76d36164-2314-4bbd-8e24-1a21b2bc2c17",
+  "resourceId": "b6d42282-518a-4dc6-a410-b3a8c5b72c05",
+  "state": "succeeded"
  }
 }
