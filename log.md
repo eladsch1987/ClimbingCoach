@@ -28,6 +28,7 @@ Effort: easy / moderate / hard. Fingers/elbows/shoulders: 0–10 pain or "ok". N
 | 2026-12-06 | 3 | Pull-up test + Park A, home (dumbbell rows instead of ring rows) | — | — | — | — | — | **Max strict pull-ups: 9** (7 on 14 Nov). Lock-offs unlocked (8+) → added to Park B |
 | 2026-12-07 | 4 | Rest | — | — | — | — | 71.9 (morning) | |
 | 2026-12-10 | 4 | Park B (first time with lock-offs) | — | — | R wrist 1/10 | — | 71.6 | Lock-offs felt easy → next time hold 5 s each position. 8–9 Dec not reported |
+| 2026-12-12 | 4 | (morning weigh-in) | — | — | — | — | 72.6 (morning) | +1.0 vs 10 Dec: likely water/food volume. 11 Dec not reported |
 
 ## Benchmarks
 | Date | Max pull-ups | 20 mm BW hang (s) | 20 mm max hang (% BW) | Weighted pull-up 2RM | Front lever | Hardest send |
