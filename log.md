@@ -30,6 +30,7 @@ Effort: easy / moderate / hard. Fingers/elbows/shoulders: 0–10 pain or "ok". N
 | 2026-12-10 | 4 | Park B (first time with lock-offs) | — | — | R wrist 1/10 | — | 71.6 | Lock-offs felt easy → next time hold 5 s each position. 8–9 Dec not reported |
 | 2026-12-12 | 4 | (morning weigh-in) | — | — | — | — | 72.6 (morning) | +1.0 vs 10 Dec: likely water (salty protein chips late on 11 Dec while driving). **Waist 90 cm** (91 on 28 Nov) |
 | 2026-12-12 | 4 | Climb (mixed), evening | — | 3 (evening, after climbing) | R wrist 0 | 7 | — | First climb since 29 Nov. Hardest: V4/V5. Fingers 3/10 > the 2/10 limit → recheck next morning |
+| 2026-12-13 | 4 | Rest | — | — | — | — | 70.3 (morning, after bowel movement) | −2.3 vs 12 Dec = water swing (salty snack 11 Dec flushed, climb). 2-week check: wk 7–13 Dec avg ~71.6 (4 weigh-ins) vs ~72.1 prior week → ~−0.5 kg/wk, waist 91→90 → keep calories |
 
 ## Benchmarks
 | Date | Max pull-ups | 20 mm BW hang (s) | 20 mm max hang (% BW) | Weighted pull-up 2RM | Front lever | Hardest send |
