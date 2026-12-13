@@ -2,8 +2,8 @@
 
 ## State (update when things change)
 - **Program start (Week 1, Day 1):** Monday 2026-11-16  ← change if Elad starts on a different day
-- **Current phase:** 1 (Re-entry)
-- **Climbing sessions/week right now:** 1
+- **Current phase:** 2 (Build) from Mon 14 Dec. Gate check 13 Dec: fingers ≤2 except 3/10 the evening after the 12 Dec climb, back to 2 next morning; climbing V4/V5; wrist 0–1. Weeks 5–6: add the 2nd climb only (no new hangboard protocol; board broken anyway).
+- **Climbing sessions/week right now:** 2 (from week 5). Template: Mon Park A, Tue Park B, Wed rest, Thu climb, Fri rest/mobility, Sat climb, Sun rest; keep a day between climbs, and no lock-offs/pull-ups the day before a climb.
 - **Phase extensions so far:** none
 - **Review 2026-12-04 (see `reviews/2026-12-04-full-review.md`):** Abrahangs done 1× in 3 weeks → target now ≥3/week (start of every home Park session + 1–2 standalone). Week 4 = benchmark week (max pull-ups) at normal volume, no deload. Phase 2 order: 2nd climb in weeks 5–6; density/repeaters from week 7 only after 2 consecutive weeks of ≥3 Abrahangs. Physio for the right wrist still not booked: ask until it is.
 - **Abrahangs friction (4 Dec):** board hangs outside in an awkward spot; pull-up bar is in his room doorway and gets used a lot. Plan: move the board next to the bar (ask parents about drilling; otherwise strap it to the bar, or use a lifting edge + dumbbells). Do Abrahangs first, then the doorway pull-ups. Doorway pull-ups count as pulling volume: none the day before a climb or the day after a hard one. Volume (4 Dec): ~8–15 extra/day, most days = 3–5× the planned pull-up volume. Rules: sets of ~3 (about half his max), never near failure, ≤15/day; ~3–4 days/week. None on climb days, the day before a climb, the day after a hard climb, Park A days, or the day before a pull-up test. Elbow pain → doorway pull-ups go first. Abrahangs before the first set of the day.
