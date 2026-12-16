@@ -32,8 +32,8 @@ Effort: easy / moderate / hard. Fingers/elbows/shoulders: 0–10 pain or "ok". N
 | 2026-12-12 | 4 | Climb (mixed), evening | — | 3 (evening, after climbing) | R wrist 0 | 7 | — | First climb since 29 Nov. Hardest: V4/V5. Fingers 3/10 > the 2/10 limit → recheck next morning |
 | 2026-12-13 | 4 | Rest | — | 2 (morning after climb) | — | — | 70.3 (morning, after bowel movement) | −2.3 vs 12 Dec = water swing (salty snack 11 Dec flushed, climb). 2-week check: wk 7–13 Dec avg ~71.6 (4 weigh-ins) vs ~72.1 prior week → ~−0.5 kg/wk, waist 91→90 → keep calories |
 | 2026-12-14 | 5 | Park A | — | — | R wrist 0 | — | 71.9 (morning) | Phase 2 starts. Pull-ups 3×7 + 2×5 (plan was 5×4–6: 7s are too close to his max of 9). Dip support holds on rings, 20 s: OK |
-| 2026-12-15 | 5 | Walk 6 km + Park B | moderate | — | — | — | 71.9 (morning) | |
-| 2026-12-16 | 5 | Rest (climb tomorrow) | — | — | — | — | 71.9 (morning) | |
+| 2026-12-15 | 5 | Walk 6 km | easy | — | — | — | 71.9 (morning) | |
+| 2026-12-16 | 5 | Park B | moderate | — | — | — | 71.9 (morning) | |
 
 ## Benchmarks
 | Date | Max pull-ups | 20 mm BW hang (s) | 20 mm max hang (% BW) | Weighted pull-up 2RM | Front lever | Hardest send |
