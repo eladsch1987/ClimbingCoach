@@ -34,8 +34,9 @@ Effort: easy / moderate / hard. Fingers/elbows/shoulders: 0–10 pain or "ok". N
 | 2026-12-14 | 5 | Park A | — | — | R wrist 0 | — | 71.9 (morning) | Phase 2 starts. Pull-ups 3×7 + 2×5 (plan was 5×4–6: 7s are too close to his max of 9). Dip support holds on rings, 20 s: OK |
 | 2026-12-15 | 5 | Walk 6 km | easy | — | — | — | 71.9 (morning) | |
 | 2026-12-16 | 5 | Park B | moderate | — | — | — | 71.9 (morning) | |
+| 2026-12-17 | 5 | No climb (planned climb not done) | — | — | — | — | — | |
 | 2026-12-18 | 5 | Walking, ~12,000 steps | easy | — | — | — | — | |
-| 2026-12-19 | 5 | Yoga 30 min (morning); climb planned tonight | easy | — | — | — | 72.4 (morning) | +0.5 vs 71.9 most of the week: normal day-to-day noise. 17 Dec not reported |
+| 2026-12-19 | 5 | Yoga 30 min (morning); climb planned tonight | easy | — | — | — | 72.4 (morning) | +0.5 vs 71.9 most of the week: normal day-to-day noise |
 
 ## Benchmarks
 | Date | Max pull-ups | 20 mm BW hang (s) | 20 mm max hang (% BW) | Weighted pull-up 2RM | Front lever | Hardest send |
