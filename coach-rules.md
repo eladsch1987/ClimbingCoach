@@ -51,6 +51,7 @@ Deload week = ~50% volume, no max efforts. Test weeks: 0, 8, 16 (see benchmarks 
 No full crimp on the board, no two-finger pockets or monos, no edges <15 mm, no one-arm hangs, no campus board. Never hang to failure. Open hand and half crimp on ≥20 mm first.
 
 ## Session menu (details in `research/report.md` §B–D)
+- **Climb warm-up (his preferred, from 20 Dec):** 3 auto-belay routes 5A→5C instead of V0–V3 boulders, then 2–3 problems around V3 before projecting. Works well for him.
 - **Climb – volume/technique:** warm-up 15–20 min → 4×4 or pyramid on V2–V3 + drills (silent feet, hover hands, down-climbing) → flash block → antagonist cool-down.
 - **Climb – projecting:** warm-up → 3–5 problems at max, 3–5 min rest, ≤5–6 quality attempts each → flash block → cool-down.
 - **Climb – once-a-week mixed:** warm-up → 25 min projecting → 15 min flashing → 15 min volume.
