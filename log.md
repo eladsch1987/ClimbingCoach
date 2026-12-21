@@ -36,7 +36,9 @@ Effort: easy / moderate / hard. Fingers/elbows/shoulders: 0–10 pain or "ok". N
 | 2026-12-16 | 5 | Park B | moderate | — | — | — | 71.9 (morning) | |
 | 2026-12-17 | 5 | No climb (planned climb not done) | — | — | — | — | — | |
 | 2026-12-18 | 5 | Walking, ~12,000 steps | easy | — | — | — | — | |
-| 2026-12-19 | 5 | Yoga 30 min (morning); climb planned tonight | easy | — | — | — | 72.4 (morning) | +0.5 vs 71.9 most of the week: normal day-to-day noise |
+| 2026-12-19 | 5 | Yoga 30 min (morning); climb moved to Sun | easy | — | — | — | 72.4 (morning) | +0.5 vs 71.9 most of the week: normal day-to-day noise |
+| 2026-12-20 | 5 | Climb | hard | 2 (next morning) | — | — | — | |
+| 2026-12-21 | 6 | (morning weigh-in) | — | — | — | — | 72.1 (morning) | |
 
 ## Benchmarks
 | Date | Max pull-ups | 20 mm BW hang (s) | 20 mm max hang (% BW) | Weighted pull-up 2RM | Front lever | Hardest send |
