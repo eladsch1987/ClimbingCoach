@@ -37,7 +37,7 @@ Effort: easy / moderate / hard. Fingers/elbows/shoulders: 0–10 pain or "ok". N
 | 2026-12-17 | 5 | No climb (planned climb not done) | — | — | — | — | — | |
 | 2026-12-18 | 5 | Walking, ~12,000 steps | easy | — | — | — | — | |
 | 2026-12-19 | 5 | Yoga 30 min (morning); climb moved to Sun | easy | — | — | — | 72.4 (morning) | +0.5 vs 71.9 most of the week: normal day-to-day noise |
-| 2026-12-20 | 5 | Climb (warm-up: 3 auto-belay routes 5A–5C instead of V0–V3 boulders) | hard | 0 | R wrist (ECU) 2 next morning | — | — | Felt more warmed up finger-wise with the route warm-up |
+| 2026-12-20 | 5 | Climb (warm-up: 3 auto-belay routes 5A–5C instead of V0–V3 boulders) | hard | 0 | R wrist (ECU) 2 next morning | — | — | Felt more warmed up finger-wise with the route warm-up. Did underclings + slopers (no pain during; wrist 2 next morning) |
 | 2026-12-21 | 6 | (morning weigh-in) | — | — | — | — | 72.1 (morning) | |
 
 ## Benchmarks
