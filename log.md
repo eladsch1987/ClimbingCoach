@@ -39,7 +39,7 @@ Effort: easy / moderate / hard. Fingers/elbows/shoulders: 0–10 pain or "ok". N
 | 2026-12-19 | 5 | Yoga 30 min (morning); climb moved to Sun | easy | — | — | — | 72.4 (morning) | +0.5 vs 71.9 most of the week: normal day-to-day noise |
 | 2026-12-20 | 5 | Climb (warm-up: 3 auto-belay routes 5A–5C instead of V0–V3 boulders) | hard | 0 | R wrist (ECU) 2 next morning | — | — | Felt more warmed up finger-wise with the route warm-up. Did underclings + slopers (no pain during; wrist 2 next morning) |
 | 2026-12-21 | 6 | (morning weigh-in) | — | — | — | — | 72.1 (morning) | |
-| 2026-12-22 | 6 | Park B (morning) | moderate | — | R wrist 1 | — | — | 71.6 (morning) | **Waist 88–89 cm** (90 on 12 Dec, 91 on 28 Nov) |
+| 2026-12-22 | 6 | Park B (morning) | moderate | — | R wrist 1 | — | 71.6 (morning) | **Waist 88–89 cm** (90 on 12 Dec, 91 on 28 Nov) |
 
 ## Benchmarks
 | Date | Max pull-ups | 20 mm BW hang (s) | 20 mm max hang (% BW) | Weighted pull-up 2RM | Front lever | Hardest send |
