@@ -42,7 +42,7 @@ Effort: easy / moderate / hard. Fingers/elbows/shoulders: 0–10 pain or "ok". N
 | 2026-12-22 | 6 | Park B (morning) | moderate | — | R wrist 1 | — | 71.6 (morning) | **Waist 88–89 cm** (90 on 12 Dec, 91 on 28 Nov) |
 | 2026-12-25 | 6 | Climb (first of the week) | — | 1 | R wrist 1 | — | 72.2 (morning) | 23–24 Dec not reported |
 | 2026-12-27 | 6 | Park A | moderate | — | — | — | 72.5 (morning) | 2-week check: avg 14–20 Dec ~72.0, 21–27 Dec ~72.1 (vs ~71.6 for 7–13 Dec) → flat; waist 88–89 (still dropping) → no calorie cut, add ~8,000 steps/day floor |
-| 2026-12-28 | 7 | (morning check-in) | — | — | — | — | — | **Waist 89 cm** |
+| 2026-12-28 | 7 | (morning check-in) | — | — | — | — | — | **Waist 89 cm**. New hangboard installed indoors |
 
 ## Benchmarks
 | Date | Max pull-ups | 20 mm BW hang (s) | 20 mm max hang (% BW) | Weighted pull-up 2RM | Front lever | Hardest send |
