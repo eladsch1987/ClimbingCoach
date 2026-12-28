@@ -1,0 +1,4 @@
+{
+  "outputDirectory": "site",
+  "functions": { "api/log.js": { "maxDuration": 30 } }
+}

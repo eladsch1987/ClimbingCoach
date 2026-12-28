@@ -117,10 +117,20 @@ ol.list li button span:last-child { color: var(--muted); font-size: 0.85rem; fle
 ol.list li.past button { color: var(--muted); }
 ol.list li.cur button { color: var(--work); font-weight: 700; }
 .foot { color: var(--muted); font-size: 0.82rem; }
+.donef { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; display: grid; gap: 10px; }
+.donef h2 { margin: 0; font: 700 1.2rem var(--font-display); }
+.donef .seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.donef .seg button { flex: 1 0 auto; min-width: 34px; padding: 8px 6px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); font: 600 0.95rem var(--font-body); }
+.donef .seg button[aria-pressed="true"] { background: var(--work); border-color: var(--work); color: #fff; }
+.donef .seg[data-k=fingers], .donef .seg[data-k=wrist] { display: grid; grid-template-columns: repeat(11, 1fr); gap: 4px; }
+.donef .seg[data-k=fingers] button, .donef .seg[data-k=wrist] button { min-width: 0; padding: 8px 0; }
+.donef label { font-weight: 600; font-size: 0.9rem; }
+.donef textarea { width: 100%; min-height: 54px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); padding: 8px; font: 0.95rem var(--font-body); }
+.donef .msg { margin: 0; font-size: 0.9rem; color: var(--muted); }
 </style>
 </head>
 <body>
-<nav style="display:flex;gap:16px;justify-content:center;padding:10px 16px;font:600 14px Inter,system-ui,sans-serif;background:var(--bg,#f1f4f3)"><a href="index.html" style="color:var(--work,var(--accent,#0B7A63))">Timer</a><a href="guide.html" style="color:var(--work,var(--accent,#0B7A63))">Exercise guide</a></nav>
+<nav style="display:flex;gap:16px;justify-content:center;padding:10px 16px;font:600 14px Inter,system-ui,sans-serif;background:var(--bg,#f1f4f3)"><a href="index.html" style="color:var(--work,var(--accent,#0B7A63))">Timer</a><a href="guide.html" style="color:var(--work,var(--accent,#0B7A63))">Exercise guide</a><a href="morning.html" style="color:var(--work,var(--accent,#0B7A63))">Morning</a></nav>
 
 
 
@@ -157,6 +167,16 @@ ol.list li.cur button { color: var(--work); font-weight: 700; }
     <button id="skip" type="button">End set ▶</button>
   </div>
   <p class="next" id="next"></p>
+
+  <section class="donef" id="doneForm" hidden>
+    <h2>Log this session</h2>
+    <label>Effort</label><div class="seg" data-k="effort"><button type="button">easy</button><button type="button">moderate</button><button type="button">hard</button></div>
+    <label>Fingers 0–10</label><div class="seg" data-k="fingers"></div>
+    <label>Right wrist 0–10</label><div class="seg" data-k="wrist"></div>
+    <label for="doneNote">Note (optional)</label><textarea id="doneNote" placeholder="e.g. pull-ups 5×5, lock-offs easy"></textarea>
+    <button class="primary" id="doneSend" type="button">Send to coach</button>
+    <p class="msg" id="doneMsg"></p>
+  </section>
 
   <details id="listWrap">
     <summary>All exercises in this session</summary>
@@ -674,15 +694,17 @@ function render() {
     els.setLabel.textContent = startedAt ? `Total time ${fmt((Date.now() - startedAt) / 1000)}` : "";
     els.big.className = "big text"; els.big.textContent = "Nice work";
     els.bar.hidden = true; els.dots.innerHTML = ""; els.pic.innerHTML = "";
-    els.cue.textContent = "Tell your coach how it went: effort, fingers/elbows/shoulders 0–10, anything that felt off.";
+    els.cue.textContent = "Fill in the box below and tap Send. It goes straight into your log.";
     els.vid.hidden = true;
     els.primary.textContent = "Start over"; els.primary.className = "primary";
     els.plus.disabled = true; els.skip.disabled = true; els.back.disabled = false;
     els.next.textContent = "";
     els.progress.textContent = `${session.items.length} of ${session.items.length} exercises`;
     markList(session.items.length);
+    showDone(true);
     return;
   }
+  showDone(false);
   const p = phases[idx];
   const item = session.items[p.ei];
   const ex = EX[item.ex];
@@ -820,6 +842,45 @@ els.swap.addEventListener("change", () => {
   applyFit(true);
 });
 els.dur.addEventListener("change", () => { fitMins = Number(els.dur.value) || 0; store("timer-dur-" + baseSession.id, String(fitMins)); applyFit(true); });
+// ---- "Send to coach": writes a row into log.md through /api/log (PIN kept on this phone) ----
+const done = { effort: null, fingers: null, wrist: null };
+document.querySelectorAll("#doneForm .seg").forEach(seg => {
+  const k = seg.dataset.k;
+  if (!seg.children.length) for (let i = 0; i <= 10; i++) { const b = document.createElement("button"); b.type = "button"; b.textContent = i; seg.appendChild(b); }
+  seg.addEventListener("click", ev => {
+    const b = ev.target.closest("button"); if (!b) return;
+    done[k] = b.textContent; seg.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  });
+});
+let doneShownFor = null;
+function showDone(on) {
+  const f = document.getElementById("doneForm");
+  f.hidden = !on;
+  if (on && doneShownFor !== session.id + startedAt) {
+    doneShownFor = session.id + startedAt;
+    document.getElementById("doneMsg").textContent = "";
+    document.getElementById("doneSend").disabled = false;
+  }
+}
+function coachPin() {
+  let pin = load("coach-pin");
+  if (!pin) { pin = (prompt("Coach PIN (asked once on this phone):") || "").trim(); if (pin) store("coach-pin", pin); }
+  return pin;
+}
+function localDate() { const d = new Date(); return new Date(d - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10); }
+document.getElementById("doneSend").addEventListener("click", async () => {
+  const msg = document.getElementById("doneMsg"), btn = document.getElementById("doneSend");
+  const pin = coachPin(); if (!pin) { msg.textContent = "Needs the PIN."; return; }
+  btn.disabled = true; msg.textContent = "Sending…";
+  const name = session.name.replace(/\s*·.*$/, "");
+  try {
+    const r = await fetch("api/log", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ pin, kind: "session", date: localDate(), session: name, effort: done.effort, fingers: done.fingers, wrist: done.wrist, note: document.getElementById("doneNote").value }) });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) { if (r.status === 401) store("coach-pin", ""); throw new Error(j.error || r.status); }
+    msg.textContent = "✓ Logged. Your coach will see it next time you chat.";
+  } catch (e) { msg.textContent = "Not sent: " + e.message; btn.disabled = false; }
+});
 els.reset.addEventListener("click", () => setSession(session.id));
 document.getElementById("cue-btn").addEventListener("click", () => { if (cuePlaying) { stopCue(); return; } if (finished) return; const q = phases[idx]; playCue(q.kind === "rest" ? cueKey(idx + 1) : cueKey(idx), true); });
 document.getElementById("voice").addEventListener("click", (ev) => {

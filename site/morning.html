@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B7A63">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon.png">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Morning check-in</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap"><style>
+/* Morning check-in: weight (+ scale photo), mirror photo lined up with a ghost of the last one, optional waist/sleep. One Send button. */
+:root {
+  --bg: #F1F4F3; --surface: #FFFFFF; --fg: #16201C; --muted: #5A6762; --line: #D5DDD9; --work: #0B7A63; --work-soft: #DCEFEA; --bad: #B3261E;
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif; --font-body: "Inter", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #101513; --surface: #18201D; --fg: #E4EBE8; --muted: #93A29C; --line: #2A3531; --work: #43C4A3; --work-soft: #163a31; --bad: #F2B8B5; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font-family: var(--font-body); }
+.wrap { max-width: 520px; margin: 0 auto; padding: 12px 16px 40px; display: grid; gap: 14px; }
+h1 { margin: 4px 0 0; font: 700 2rem var(--font-display); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card h2 { margin: 0; font: 700 1.25rem var(--font-display); }
+.tip { margin: 0; color: var(--muted); font-size: 0.86rem; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+input[type=number] { width: 120px; font: 600 1.4rem var(--font-body); padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); }
+input.small { width: 90px; font-size: 1.05rem; }
+button, .filebtn { font: 600 0.95rem var(--font-body); padding: 10px 14px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); cursor: pointer; }
+button.primary { background: var(--work); border-color: var(--work); color: #fff; font-size: 1.1rem; padding: 14px; width: 100%; }
+button:disabled { opacity: 0.5; }
+.filebtn input { display: none; }
+.thumb { max-width: 100%; max-height: 220px; border-radius: 8px; display: block; }
+.cam { position: relative; width: 100%; aspect-ratio: 3 / 4; background: #000; border-radius: 10px; overflow: hidden; }
+.cam video, .cam img, .cam canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.cam .ghost { opacity: 0.35; pointer-events: none; }
+.cam .grid { pointer-events: none; }
+.cam .count { position: absolute; inset: 0; display: grid; place-items: center; font: 700 6rem var(--font-display); color: #fff; text-shadow: 0 2px 12px #000; pointer-events: none; }
+label { font-weight: 600; font-size: 0.9rem; }
+.msg { margin: 0; font-size: 0.95rem; }
+.msg.err { color: var(--bad); }
+</style>
+</head>
+<body>
+<nav style="display:flex;gap:16px;justify-content:center;padding:10px 16px;font:600 14px Inter,system-ui,sans-serif;background:var(--bg,#f1f4f3)"><a href="index.html" style="color:var(--work,var(--accent,#0B7A63))">Timer</a><a href="guide.html" style="color:var(--work,var(--accent,#0B7A63))">Exercise guide</a><a href="morning.html" style="color:var(--work,var(--accent,#0B7A63))">Morning</a></nav>
+
+
+
+
+
+<div class="wrap">
+  <h1>Morning check-in</h1>
+  <p class="tip">Every morning, same order: toilet → scale → mirror. Before eating or drinking.</p>
+
+  <section class="card">
+    <h2>1 · Weight</h2>
+    <div class="row"><input id="kg" type="number" inputmode="decimal" step="0.1" min="40" max="150" placeholder="72.0" aria-label="Weight in kg"><span>kg</span></div>
+    <div class="row">
+      <label class="filebtn">📷 Photo of the scale<input id="scaleFile" type="file" accept="image/*" capture="environment"></label>
+      <span class="tip">optional</span>
+    </div>
+    <img id="scalePrev" class="thumb" alt="" hidden>
+  </section>
+
+  <section class="card">
+    <h2>2 · Mirror photo</h2>
+    <p class="tip">Same spot, same light, same clothes (or none), relaxed, arms slightly out. Line yourself up with the faint ghost of your last photo.</p>
+    <div class="cam" id="cam" hidden>
+      <video id="video" playsinline muted autoplay></video>
+      <img id="ghost" class="ghost" alt="" hidden>
+      <canvas id="grid" class="grid"></canvas>
+      <div class="count" id="count"></div>
+    </div>
+    <img id="mirrorPrev" class="thumb" alt="" hidden>
+    <div class="row">
+      <button id="camBtn" type="button">Open camera</button>
+      <button id="flipBtn" type="button" hidden>Switch camera</button>
+      <button id="shotBtn" type="button" hidden>Take photo</button>
+      <button id="timerBtn" type="button" hidden>5 s timer</button>
+      <label class="filebtn">or pick a photo<input id="mirrorFile" type="file" accept="image/*"></label>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>3 · Extras <span class="tip">(optional)</span></h2>
+    <div class="row"><label for="waist">Waist (Saturdays)</label><input id="waist" class="small" type="number" inputmode="decimal" step="0.5" placeholder="89"> cm</div>
+    <div class="row"><label for="sleep">Sleep</label><input id="sleep" class="small" type="number" inputmode="decimal" step="0.5" placeholder="7"> h</div>
+    <div class="row" style="width:100%"><label for="note">Note</label><input id="note" type="text" style="flex:1;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--fg)" placeholder="e.g. salty dinner, wrist 1"></div>
+  </section>
+
+  <button class="primary" id="send" type="button">Send to coach</button>
+  <p class="msg" id="msg"></p>
+  <p class="tip">Weight goes into your training log. Photos go to your private photo folder, never the public log. The last mirror photo also stays on this phone for the ghost.</p>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const load = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+const store = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+const localDate = () => { const d = new Date(); return new Date(d - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10); };
+let scaleJpg = null, mirrorJpg = null, stream = null, facing = "environment";
+
+// Downscale any image source to a JPEG data URL.
+function toJpeg(src, w0, h0, max, q) {
+  const k = Math.min(1, max / Math.max(w0, h0));
+  const c = document.createElement("canvas"); c.width = Math.round(w0 * k); c.height = Math.round(h0 * k);
+  c.getContext("2d").drawImage(src, 0, 0, c.width, c.height);
+  return c.toDataURL("image/jpeg", q);
+}
+function fileToJpeg(file) {
+  return new Promise((ok, bad) => {
+    const img = new Image();
+    img.onload = () => { ok(toJpeg(img, img.naturalWidth, img.naturalHeight, 1280, 0.82)); URL.revokeObjectURL(img.src); };
+    img.onerror = () => bad(new Error("Could not read that photo"));
+    img.src = URL.createObjectURL(file);
+  });
+}
+function setMirror(jpg) {
+  mirrorJpg = jpg; $("mirrorPrev").src = jpg; $("mirrorPrev").hidden = false;
+}
+$("scaleFile").addEventListener("change", async e => {
+  const f = e.target.files[0]; if (!f) return;
+  scaleJpg = await fileToJpeg(f); $("scalePrev").src = scaleJpg; $("scalePrev").hidden = false;
+});
+$("mirrorFile").addEventListener("change", async e => {
+  const f = e.target.files[0]; if (!f) return;
+  stopCam(); setMirror(await fileToJpeg(f));
+});
+
+// Live camera with a ghost of the last mirror photo and a centre line + thirds grid.
+const ghostSrc = load("mirror-ghost");
+if (ghostSrc) $("ghost").src = ghostSrc;
+async function startCam() {
+  stopCam();
+  try {
+    stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: facing, width: { ideal: 1920 }, height: { ideal: 1440 } }, audio: false });
+  } catch (e) { $("msg").textContent = "Camera not available here. Use “or pick a photo”."; $("msg").className = "msg err"; return; }
+  $("video").srcObject = stream;
+  $("video").style.transform = facing === "user" ? "scaleX(-1)" : "";
+  $("cam").hidden = false; $("mirrorPrev").hidden = true;
+  $("ghost").hidden = !ghostSrc;
+  ["flipBtn", "shotBtn", "timerBtn"].forEach(id => $(id).hidden = false);
+  $("camBtn").textContent = "Close camera";
+  drawGrid();
+}
+function stopCam() {
+  if (stream) stream.getTracks().forEach(t => t.stop());
+  stream = null; $("cam").hidden = true;
+  ["flipBtn", "shotBtn", "timerBtn"].forEach(id => $(id).hidden = true);
+  $("camBtn").textContent = mirrorJpg ? "Retake" : "Open camera";
+}
+function drawGrid() {
+  const c = $("grid"), r = c.getBoundingClientRect(); c.width = r.width; c.height = r.height;
+  const g = c.getContext("2d"); g.strokeStyle = "rgba(255,255,255,0.35)"; g.lineWidth = 1;
+  [[1/2, true], [1/3, false], [2/3, false]].forEach(([f]) => { g.beginPath(); g.moveTo(0, c.height * f); g.lineTo(c.width, c.height * f); g.stroke(); });
+  g.beginPath(); g.moveTo(c.width / 2, 0); g.lineTo(c.width / 2, c.height); g.stroke();
+}
+function snap() {
+  const v = $("video"); if (!v.videoWidth) return;
+  // Crop to the same 3:4 frame the preview shows, so every photo has the same framing.
+  const W = v.videoWidth, H = v.videoHeight, want = 3 / 4;
+  let sw = W, sh = H; if (W / H > want) sw = H * want; else sh = W / want;
+  const c = document.createElement("canvas"); c.width = Math.round(sw); c.height = Math.round(sh);
+  const g = c.getContext("2d");
+  if (facing === "user") { g.translate(c.width, 0); g.scale(-1, 1); }
+  g.drawImage(v, (W - sw) / 2, (H - sh) / 2, sw, sh, 0, 0, c.width, c.height);
+  setMirror(toJpeg(c, c.width, c.height, 1280, 0.82));
+  stopCam();
+}
+$("camBtn").addEventListener("click", () => stream ? stopCam() : startCam());
+$("flipBtn").addEventListener("click", () => { facing = facing === "user" ? "environment" : "user"; startCam(); });
+$("shotBtn").addEventListener("click", snap);
+$("timerBtn").addEventListener("click", () => {
+  let n = 5; $("count").textContent = n;
+  const t = setInterval(() => { n--; if (n > 0) { $("count").textContent = n; try { navigator.vibrate && navigator.vibrate(80); } catch (e) {} } else { clearInterval(t); $("count").textContent = ""; snap(); } }, 1000);
+});
+addEventListener("resize", () => { if (stream) drawGrid(); });
+
+function coachPin() {
+  let pin = load("coach-pin");
+  if (!pin) { pin = (prompt("Coach PIN (asked once on this phone):") || "").trim(); if (pin) store("coach-pin", pin); }
+  return pin;
+}
+$("send").addEventListener("click", async () => {
+  const msg = $("msg"), btn = $("send");
+  const kg = $("kg").value.trim();
+  if (!kg && !mirrorJpg && !scaleJpg) { msg.textContent = "Add at least your weight."; msg.className = "msg err"; return; }
+  const pin = coachPin(); if (!pin) { msg.textContent = "Needs the PIN."; msg.className = "msg err"; return; }
+  btn.disabled = true; msg.className = "msg"; msg.textContent = "Sending…";
+  try {
+    const r = await fetch("api/log", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({
+      pin, kind: "morning", date: localDate(), weight: kg, waist: $("waist").value, sleep: $("sleep").value, note: $("note").value,
+      scalePhoto: scaleJpg, mirrorPhoto: mirrorJpg }) });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) { if (r.status === 401) store("coach-pin", ""); throw new Error(j.error || r.status); }
+    if (mirrorJpg) { const img = new Image(); img.onload = () => store("mirror-ghost", toJpeg(img, img.naturalWidth, img.naturalHeight, 480, 0.6)); img.src = mirrorJpg; }
+    store("morning-last", localDate());
+    msg.textContent = "✓ Logged" + (j.saved && j.saved.length ? " with photos" : "") + ". Have a good day.";
+  } catch (e) { msg.className = "msg err"; msg.textContent = "Not sent: " + e.message; btn.disabled = false; }
+});
+if (load("morning-last") === localDate()) { $("msg").textContent = "You already sent today's check-in. Sending again adds another row."; }
+</script>
+
+</body>
+</html>
