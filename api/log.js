@@ -10,7 +10,7 @@ const GH = "https://api.github.com";
 function env(k, d) { return process.env[k] || d; }
 function week(date) { return Math.floor((Date.parse(date + "T00:00:00Z") - START) / 864e5 / 7) + 1; }
 function clean(s, n = 200) { return String(s == null ? "" : s).replace(/[|\r\n]+/g, " ").trim().slice(0, n); }
-function num(v, lo, hi) { const x = Number(v); return Number.isFinite(x) && x >= lo && x <= hi ? x : null; }
+function num(v, lo, hi) { if (v == null || String(v).trim() === "") return null; const x = Number(v); return Number.isFinite(x) && x >= lo && x <= hi ? x : null; }
 
 async function gh(path, opts = {}) {
   const r = await fetch(GH + path, { ...opts, headers: { Authorization: `Bearer ${env("GITHUB_TOKEN")}`, Accept: "application/vnd.github+json", "User-Agent": "climbing-coach-app", ...(opts.headers || {}) } });

@@ -45,7 +45,7 @@ Effort: easy / moderate / hard. Fingers/elbows/shoulders: 0–10 pain or "ok". N
 | 2026-12-28 | 7 | (morning check-in) | — | — | — | — | — | **Waist 89 cm**. New hangboard installed indoors. **Abrahangs** done (1st of week 7) |
 | 2026-12-29 | 7 | Park B (instead of the planned climb) | moderate | — | forearms still tight (since 25 Dec climb) | — | — | |
 | 2026-12-30 | 7 | (morning check-in) | — | — | — | — | 71.3 (morning) | |
-| 2026-12-30 | 7 | (morning check-in) | — | — | — | 0 | — | photos: scale + mirror _(app)_ |
+| 2026-12-30 | 7 | (morning check-in) | — | — | — | — | — | photos: scale + mirror _(app)_ — first app test, during the day: scale photo shows 72.1 (clothes/food), not a morning weight |
 
 ## Benchmarks
 | Date | Max pull-ups | 20 mm BW hang (s) | 20 mm max hang (% BW) | Weighted pull-up 2RM | Front lever | Hardest send |
