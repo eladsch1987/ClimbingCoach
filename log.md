@@ -44,7 +44,7 @@ Effort: easy / moderate / hard. Fingers/elbows/shoulders: 0–10 pain or "ok". N
 | 2026-12-27 | 6 | Park A | moderate | — | — | — | 72.5 (morning) | 2-week check: avg 14–20 Dec ~72.0, 21–27 Dec ~72.1 (vs ~71.6 for 7–13 Dec) → flat; waist 88–89 (still dropping) → no calorie cut, add ~8,000 steps/day floor |
 | 2026-12-28 | 7 | (morning check-in) | — | — | — | — | — | **Waist 89 cm**. New hangboard installed indoors. **Abrahangs** done (1st of week 7) |
 | 2026-12-29 | 7 | Park B (instead of the planned climb) | moderate | — | forearms still tight (since 25 Dec climb) | — | — | |
-| 2026-12-30 | 7 | (morning check-in) | — | — | — | — | 71.3 (morning) | |
+| 2026-12-30 | 7 | (morning check-in) | — | — | — | — | 71.3 (morning) | Low reading: bad food + serious diarrhea the evening before (fluid loss) → treat as an outlier |
 | 2026-12-30 | 7 | (morning check-in) | — | — | — | — | — | photos: scale + mirror _(app)_ — first app test, during the day: scale photo shows 72.1 (clothes/food), not a morning weight |
 
 ## Benchmarks
