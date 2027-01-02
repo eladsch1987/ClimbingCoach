@@ -47,6 +47,8 @@ Effort: easy / moderate / hard. Fingers/elbows/shoulders: 0–10 pain or "ok". N
 | 2026-12-30 | 7 | (morning check-in) | — | — | — | — | 71.3 (morning) | Low reading: bad food + serious diarrhea the evening before (fluid loss) → treat as an outlier |
 | 2026-12-30 | 7 | (morning check-in) | — | — | — | — | — | photos: scale + mirror _(app)_ — first app test, during the day: scale photo shows 72.1 (clothes/food), not a morning weight |
 | 2026-12-31 | 7 | (morning check-in) | — | — | — | — | 71.6 (morning) | photos: mirror _(app)_ |
+| 2026-12-31 | 7 | Climb (gym: boulder mostly closed, auto-belay routes available) | — | — | — | — | — | Details not reported yet |
+| 2027-01-01 | 7 | Rest | — | — | — | — | — | |
 
 ## Benchmarks
 | Date | Max pull-ups | 20 mm BW hang (s) | 20 mm max hang (% BW) | Weighted pull-up 2RM | Front lever | Hardest send |
